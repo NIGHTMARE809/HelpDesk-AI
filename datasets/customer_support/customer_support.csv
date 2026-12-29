@@ -1,0 +1,801 @@
+intent_id,category,question,answer
+intent_073,General Support,Can you help me with understand the shopping process?,"Choose a product, add it to your cart, provide your delivery details and complete checkout using an available payment method."
+intent_037,Account and Login,I have a problem with delete my account.,Contact customer support to request account deletion and learn about any applicable requirements.
+intent_057,Complaints,What should I do about a damaged product complaint?,We are sorry the product arrived damaged. Please share photographs and your order details for review.
+intent_049,Product Information,How can I product recommendations?,"You can compare product features, specifications and customer reviews to find an option that suits your needs."
+intent_064,Technical Support,Could you guide me regarding a product page error?,"Refresh the page and try opening it again. If the error continues, contact customer support."
+intent_053,Complaints,I need help with an unresolved complaint.,Please provide your previous complaint reference so customer support can review the matter.
+intent_035,Account and Login,I am facing an issue with a login problem.,"Check your email address and password, then try resetting your password if the problem continues."
+intent_064,Technical Support,What is the process for a product page error?,"Refresh the page and try opening it again. If the error continues, contact customer support."
+intent_045,Product Information,How can I product compatibility?,Review the product specifications to check compatibility. Contact customer support if you need clarification.
+intent_077,General Support,What should I do about get assistance with an order issue?,Please provide your order details and explain the issue so customer support can investigate.
+intent_049,Product Information,Please tell me how to handle product recommendations.,"You can compare product features, specifications and customer reviews to find an option that suits your needs."
+intent_064,Technical Support,I have a problem with a product page error.,"Refresh the page and try opening it again. If the error continues, contact customer support."
+intent_078,General Support,I am facing an issue with understand the return policy.,Return conditions depend on the product category and applicable policy. Check the return information on the product page.
+intent_033,Account and Login,Could you guide me regarding update account details?,Open your account settings to view and update the personal details that can be edited.
+intent_002,Orders and Delivery,I have a problem with a missing order.,"Please check the delivery status and confirm the delivery address. If the order is marked delivered but is missing, contact customer support."
+intent_079,General Support,I need help with know about customer support.,"Customer support can help with orders, payments, returns, accounts, product information and technical issues."
+intent_017,Returns and Refunds,Could you guide me regarding a return pickup?,You can check the return pickup status in your order details if a pickup has been scheduled.
+intent_037,Account and Login,I am facing an issue with delete my account.,Contact customer support to request account deletion and learn about any applicable requirements.
+intent_034,Account and Login,How can I change my phone number?,Check your account settings for the option to update your registered phone number.
+intent_010,Returns and Refunds,Please tell me how to handle return an item.,"Open the Orders section, select the item and check whether the return option is available under the return policy."
+intent_039,Account and Login,I am facing an issue with not receiving a verification code.,Check your network connection and registered contact details. Wait briefly before requesting another verification code.
+intent_008,Orders and Delivery,I am facing an issue with delivery instructions.,You may be able to add delivery instructions before dispatch. Check your order details or contact customer support.
+intent_061,Technical Support,Please tell me how to handle a checkout error.,"Refresh the page, check your connection and try again. If the problem continues, contact customer support with the error message."
+intent_042,Product Information,I need help with product colours.,Available colours are listed on the product page. Options may vary depending on stock.
+intent_020,Payments and Billing,How can I a failed payment?,"Check whether money was deducted from your account. If it was, contact customer support with the transaction details."
+intent_020,Payments and Billing,I need help with a failed payment.,"Check whether money was deducted from your account. If it was, contact customer support with the transaction details."
+intent_048,Product Information,What is the process for product care instructions?,Check the product description or included documentation for care and maintenance instructions.
+intent_023,Payments and Billing,I need help with a payment receipt.,You can check your order details or registered email for the payment receipt.
+intent_023,Payments and Billing,What is the process for a payment receipt?,You can check your order details or registered email for the payment receipt.
+intent_037,Account and Login,I want to know about delete my account.,Contact customer support to request account deletion and learn about any applicable requirements.
+intent_006,Orders and Delivery,I have a problem with a damaged package.,"If your package arrives damaged, keep the packaging and contact customer support with photographs and your order details."
+intent_073,General Support,I have a problem with understand the shopping process.,"Choose a product, add it to your cart, provide your delivery details and complete checkout using an available payment method."
+intent_073,General Support,How can I understand the shopping process?,"Choose a product, add it to your cart, provide your delivery details and complete checkout using an available payment method."
+intent_022,Payments and Billing,What is the process for available payment methods?,Available payment methods are displayed during checkout. Choose one of the options shown there.
+intent_054,Complaints,I have a problem with incorrect product information.,Thank you for reporting this. Please share the product name and the information you believe is incorrect.
+intent_061,Technical Support,Can you help me with a checkout error?,"Refresh the page, check your connection and try again. If the problem continues, contact customer support with the error message."
+intent_051,Complaints,How can I a rude delivery experience?,We apologise for the unpleasant experience. Please provide the order details and describe what happened so the complaint can be reviewed.
+intent_023,Payments and Billing,I want to know about a payment receipt.,You can check your order details or registered email for the payment receipt.
+intent_063,Technical Support,I need help with a search problem.,Check your spelling and try a simpler search term. You can also refresh the page.
+intent_067,Technical Support,What is the process for an app update problem?,"Check your internet connection and available device storage, then try updating the app again."
+intent_022,Payments and Billing,I need help with available payment methods.,Available payment methods are displayed during checkout. Choose one of the options shown there.
+intent_044,Product Information,I have a problem with product warranty.,Warranty coverage depends on the product and manufacturer. Check the product details or warranty information.
+intent_049,Product Information,What is the process for product recommendations?,"You can compare product features, specifications and customer reviews to find an option that suits your needs."
+intent_073,General Support,I need help with understand the shopping process.,"Choose a product, add it to your cart, provide your delivery details and complete checkout using an available payment method."
+intent_032,Account and Login,What is the process for a locked account?,Your account may be temporarily restricted for security reasons. Contact customer support for assistance.
+intent_028,Payments and Billing,How can I an invoice?,You can look for the invoice in your order details or registered email.
+intent_030,Account and Login,Can you help me with reset my password?,Select Forgot Password on the login page and follow the instructions to reset your password.
+intent_019,Returns and Refunds,I need help with return eligibility.,"Return eligibility depends on the product category, condition and applicable return policy. Check the item's return details."
+intent_040,Product Information,I need help with product availability.,Check the product page for the latest stock availability.
+intent_031,Account and Login,I want to know about a forgotten email address.,Try checking previous order confirmations in your email inbox. Contact customer support if you still cannot identify your registered email.
+intent_007,Orders and Delivery,I am facing an issue with a partial delivery.,"Please check whether the items were shipped separately. If an item is still missing, contact customer support with your order details."
+intent_021,Payments and Billing,Can you help me with a duplicate payment?,"If you believe you were charged twice, keep both transaction references and contact customer support."
+intent_067,Technical Support,I have a problem with an app update problem.,"Check your internet connection and available device storage, then try updating the app again."
+intent_038,Account and Login,What should I do about suspicious account activity?,"If you notice unfamiliar activity, change your password and contact customer support immediately."
+intent_073,General Support,I want to know about understand the shopping process.,"Choose a product, add it to your cart, provide your delivery details and complete checkout using an available payment method."
+intent_039,Account and Login,I need help with not receiving a verification code.,Check your network connection and registered contact details. Wait briefly before requesting another verification code.
+intent_065,Technical Support,I want to know about a cart not updating.,Refresh your cart and check whether the item is still available. Try adding the item again if necessary.
+intent_075,General Support,How can I give feedback?,You can share your feedback through the customer support section of the website or app.
+intent_030,Account and Login,I need help with reset my password.,Select Forgot Password on the login page and follow the instructions to reset your password.
+intent_015,Returns and Refunds,How can I a wrong item?,Please report the incorrect item to customer support and provide your order details and photographs.
+intent_053,Complaints,I am facing an issue with an unresolved complaint.,Please provide your previous complaint reference so customer support can review the matter.
+intent_003,Orders and Delivery,I want to know about change my delivery address.,Address changes may only be possible before an order is dispatched. Contact customer support with your order details.
+intent_060,Technical Support,Can you help me with a website loading problem?,Try refreshing the page and checking your internet connection. You can also try another browser.
+intent_018,Returns and Refunds,Please tell me how to handle a missing refund.,"Check your payment history and refund status first. If the refund is still missing, contact customer support."
+intent_017,Returns and Refunds,Can you help me with a return pickup?,You can check the return pickup status in your order details if a pickup has been scheduled.
+intent_018,Returns and Refunds,How can I a missing refund?,"Check your payment history and refund status first. If the refund is still missing, contact customer support."
+intent_009,Orders and Delivery,Can you help me with the estimated delivery date?,You can find the estimated delivery date in the tracking section of your order.
+intent_000,Orders and Delivery,What is the process for track my order?,You can track your order from the Orders section of your account. Select the order to view its latest status.
+intent_035,Account and Login,Could you guide me regarding a login problem?,"Check your email address and password, then try resetting your password if the problem continues."
+intent_005,Orders and Delivery,How can I a delivery notification?,A delivery notification usually means the courier has updated the shipment status. Check your tracking details for confirmation.
+intent_046,Product Information,What should I do about product authenticity?,Review the product listing and seller information. Contact customer support if you have concerns about authenticity.
+intent_007,Orders and Delivery,I have a problem with a partial delivery.,"Please check whether the items were shipped separately. If an item is still missing, contact customer support with your order details."
+intent_066,Technical Support,I want to know about a website error message.,"Note the error message, refresh the page and try again. Contact customer support if the problem persists."
+intent_001,Orders and Delivery,What should I do about a delayed order?,Your order may be delayed because of processing or transportation issues. Check the tracking page for the latest update.
+intent_073,General Support,I am facing an issue with understand the shopping process.,"Choose a product, add it to your cart, provide your delivery details and complete checkout using an available payment method."
+intent_017,Returns and Refunds,I have a problem with a return pickup.,You can check the return pickup status in your order details if a pickup has been scheduled.
+intent_076,General Support,What is the process for find help on the website?,Look for the Help or Customer Support section on the website for assistance.
+intent_053,Complaints,What is the process for an unresolved complaint?,Please provide your previous complaint reference so customer support can review the matter.
+intent_040,Product Information,Can you help me with product availability?,Check the product page for the latest stock availability.
+intent_045,Product Information,I need help with product compatibility.,Review the product specifications to check compatibility. Contact customer support if you need clarification.
+intent_027,Payments and Billing,Could you guide me regarding a discount not applied?,"Check the offer conditions, expiry date and minimum purchase requirements before applying the discount again."
+intent_026,Payments and Billing,Please tell me how to handle an incorrect charge.,Please compare the charge with your order total and contact customer support with the transaction reference.
+intent_035,Account and Login,What is the process for a login problem?,"Check your email address and password, then try resetting your password if the problem continues."
+intent_057,Complaints,Please tell me how to handle a damaged product complaint.,We are sorry the product arrived damaged. Please share photographs and your order details for review.
+intent_032,Account and Login,How can I a locked account?,Your account may be temporarily restricted for security reasons. Contact customer support for assistance.
+intent_062,Technical Support,I am facing an issue with an app crashing.,"Try restarting the app and checking for updates. If the issue continues, contact customer support with your device details."
+intent_023,Payments and Billing,Can you help me with a payment receipt?,You can check your order details or registered email for the payment receipt.
+intent_078,General Support,Can you help me with understand the return policy?,Return conditions depend on the product category and applicable policy. Check the return information on the product page.
+intent_043,Product Information,I have a problem with product sizes.,Check the size options and size guide on the product page before placing your order.
+intent_035,Account and Login,I want to know about a login problem.,"Check your email address and password, then try resetting your password if the problem continues."
+intent_070,General Support,What should I do about contact customer support?,Please use the customer support contact option available on the website or app for assistance.
+intent_050,Complaints,Could you guide me regarding poor customer service?,We are sorry to hear about your experience. Please share the details of your issue with customer support so it can be reviewed.
+intent_021,Payments and Billing,What should I do about a duplicate payment?,"If you believe you were charged twice, keep both transaction references and contact customer support."
+intent_064,Technical Support,How can I a product page error?,"Refresh the page and try opening it again. If the error continues, contact customer support."
+intent_068,Technical Support,What is the process for a notification problem?,Check your device notification settings and the notification permissions for the app.
+intent_024,Payments and Billing,Could you guide me regarding a payment confirmation?,Check your order history and payment status. A successful payment should be reflected in your order details.
+intent_000,Orders and Delivery,I am facing an issue with track my order.,You can track your order from the Orders section of your account. Select the order to view its latest status.
+intent_035,Account and Login,I have a problem with a login problem.,"Check your email address and password, then try resetting your password if the problem continues."
+intent_002,Orders and Delivery,I am facing an issue with a missing order.,"Please check the delivery status and confirm the delivery address. If the order is marked delivered but is missing, contact customer support."
+intent_074,General Support,Could you guide me regarding know whether my request was received?,Check your registered email or account notifications for an acknowledgement of your request.
+intent_064,Technical Support,I want to know about a product page error.,"Refresh the page and try opening it again. If the error continues, contact customer support."
+intent_039,Account and Login,Could you guide me regarding not receiving a verification code?,Check your network connection and registered contact details. Wait briefly before requesting another verification code.
+intent_049,Product Information,I have a problem with product recommendations.,"You can compare product features, specifications and customer reviews to find an option that suits your needs."
+intent_052,Complaints,What should I do about a repeated delivery delay?,We understand that repeated delays are frustrating. Please share your order details so customer support can investigate.
+intent_032,Account and Login,Please tell me how to handle a locked account.,Your account may be temporarily restricted for security reasons. Contact customer support for assistance.
+intent_001,Orders and Delivery,How can I a delayed order?,Your order may be delayed because of processing or transportation issues. Check the tracking page for the latest update.
+intent_058,Complaints,Could you guide me regarding feedback about the service?,Thank you for your feedback. We appreciate you taking the time to share your experience.
+intent_038,Account and Login,Please tell me how to handle suspicious account activity.,"If you notice unfamiliar activity, change your password and contact customer support immediately."
+intent_042,Product Information,Can you help me with product colours?,Available colours are listed on the product page. Options may vary depending on stock.
+intent_026,Payments and Billing,I have a problem with an incorrect charge.,Please compare the charge with your order total and contact customer support with the transaction reference.
+intent_060,Technical Support,Please tell me how to handle a website loading problem.,Try refreshing the page and checking your internet connection. You can also try another browser.
+intent_017,Returns and Refunds,What should I do about a return pickup?,You can check the return pickup status in your order details if a pickup has been scheduled.
+intent_040,Product Information,I have a problem with product availability.,Check the product page for the latest stock availability.
+intent_063,Technical Support,Could you guide me regarding a search problem?,Check your spelling and try a simpler search term. You can also refresh the page.
+intent_065,Technical Support,What should I do about a cart not updating?,Refresh your cart and check whether the item is still available. Try adding the item again if necessary.
+intent_026,Payments and Billing,Can you help me with an incorrect charge?,Please compare the charge with your order total and contact customer support with the transaction reference.
+intent_062,Technical Support,I want to know about an app crashing.,"Try restarting the app and checking for updates. If the issue continues, contact customer support with your device details."
+intent_005,Orders and Delivery,I am facing an issue with a delivery notification.,A delivery notification usually means the courier has updated the shipment status. Check your tracking details for confirmation.
+intent_058,Complaints,What should I do about feedback about the service?,Thank you for your feedback. We appreciate you taking the time to share your experience.
+intent_047,Product Information,Could you guide me regarding product reviews?,You can read customer reviews on the product page to learn about other buyers' experiences.
+intent_077,General Support,Can you help me with get assistance with an order issue?,Please provide your order details and explain the issue so customer support can investigate.
+intent_003,Orders and Delivery,What should I do about change my delivery address?,Address changes may only be possible before an order is dispatched. Contact customer support with your order details.
+intent_043,Product Information,Could you guide me regarding product sizes?,Check the size options and size guide on the product page before placing your order.
+intent_002,Orders and Delivery,What should I do about a missing order?,"Please check the delivery status and confirm the delivery address. If the order is marked delivered but is missing, contact customer support."
+intent_052,Complaints,Can you help me with a repeated delivery delay?,We understand that repeated delays are frustrating. Please share your order details so customer support can investigate.
+intent_011,Returns and Refunds,How can I a refund status?,You can check your refund status in the order details or payment history.
+intent_001,Orders and Delivery,Could you guide me regarding a delayed order?,Your order may be delayed because of processing or transportation issues. Check the tracking page for the latest update.
+intent_019,Returns and Refunds,I am facing an issue with return eligibility.,"Return eligibility depends on the product category, condition and applicable return policy. Check the item's return details."
+intent_068,Technical Support,Could you guide me regarding a notification problem?,Check your device notification settings and the notification permissions for the app.
+intent_060,Technical Support,Could you guide me regarding a website loading problem?,Try refreshing the page and checking your internet connection. You can also try another browser.
+intent_048,Product Information,I need help with product care instructions.,Check the product description or included documentation for care and maintenance instructions.
+intent_059,Complaints,How can I escalate an issue?,Please share your previous complaint reference and a brief description of the unresolved issue so it can be reviewed for escalation.
+intent_057,Complaints,Could you guide me regarding a damaged product complaint?,We are sorry the product arrived damaged. Please share photographs and your order details for review.
+intent_016,Returns and Refunds,Can you help me with a refund for a cancelled order?,"If your cancellation is approved, the refund process will depend on the payment method and applicable policy."
+intent_004,Orders and Delivery,Can you help me with cancel an order?,You may be able to cancel an order before it is dispatched. Open the Orders section and check whether cancellation is available.
+intent_072,General Support,I want to know about find information about an order.,You can find order information in the Orders section of your account.
+intent_026,Payments and Billing,What should I do about an incorrect charge?,Please compare the charge with your order total and contact customer support with the transaction reference.
+intent_014,Returns and Refunds,I am facing an issue with a damaged item return.,Keep the damaged item and its packaging. Contact customer support with photographs and your order details.
+intent_058,Complaints,Can you help me with feedback about the service?,Thank you for your feedback. We appreciate you taking the time to share your experience.
+intent_072,General Support,I have a problem with find information about an order.,You can find order information in the Orders section of your account.
+intent_055,Complaints,How can I a missing item complaint?,We are sorry about the missing item. Please share your order details so the issue can be investigated.
+intent_070,General Support,I need help with contact customer support.,Please use the customer support contact option available on the website or app for assistance.
+intent_043,Product Information,I need help with product sizes.,Check the size options and size guide on the product page before placing your order.
+intent_048,Product Information,How can I product care instructions?,Check the product description or included documentation for care and maintenance instructions.
+intent_031,Account and Login,I need help with a forgotten email address.,Try checking previous order confirmations in your email inbox. Contact customer support if you still cannot identify your registered email.
+intent_041,Product Information,I have a problem with product specifications.,"The product page contains the available specifications, features and description."
+intent_013,Returns and Refunds,Could you guide me regarding exchange an item?,Check the order details to see whether an exchange option is available for your item.
+intent_050,Complaints,I have a problem with poor customer service.,We are sorry to hear about your experience. Please share the details of your issue with customer support so it can be reviewed.
+intent_036,Account and Login,What is the process for verify my account?,Follow the verification instructions sent to your registered email address or phone number.
+intent_072,General Support,Please tell me how to handle find information about an order.,You can find order information in the Orders section of your account.
+intent_041,Product Information,Could you guide me regarding product specifications?,"The product page contains the available specifications, features and description."
+intent_058,Complaints,What is the process for feedback about the service?,Thank you for your feedback. We appreciate you taking the time to share your experience.
+intent_052,Complaints,How can I a repeated delivery delay?,We understand that repeated delays are frustrating. Please share your order details so customer support can investigate.
+intent_051,Complaints,I have a problem with a rude delivery experience.,We apologise for the unpleasant experience. Please provide the order details and describe what happened so the complaint can be reviewed.
+intent_024,Payments and Billing,I need help with a payment confirmation.,Check your order history and payment status. A successful payment should be reflected in your order details.
+intent_000,Orders and Delivery,Please tell me how to handle track my order.,You can track your order from the Orders section of your account. Select the order to view its latest status.
+intent_014,Returns and Refunds,What is the process for a damaged item return?,Keep the damaged item and its packaging. Contact customer support with photographs and your order details.
+intent_056,Complaints,I need help with a billing complaint.,Please provide the order number and transaction details so customer support can review the billing issue.
+intent_027,Payments and Billing,Can you help me with a discount not applied?,"Check the offer conditions, expiry date and minimum purchase requirements before applying the discount again."
+intent_038,Account and Login,I want to know about suspicious account activity.,"If you notice unfamiliar activity, change your password and contact customer support immediately."
+intent_053,Complaints,Please tell me how to handle an unresolved complaint.,Please provide your previous complaint reference so customer support can review the matter.
+intent_072,General Support,How can I find information about an order?,You can find order information in the Orders section of your account.
+intent_011,Returns and Refunds,What is the process for a refund status?,You can check your refund status in the order details or payment history.
+intent_040,Product Information,What is the process for product availability?,Check the product page for the latest stock availability.
+intent_008,Orders and Delivery,I have a problem with delivery instructions.,You may be able to add delivery instructions before dispatch. Check your order details or contact customer support.
+intent_059,Complaints,I want to know about escalate an issue.,Please share your previous complaint reference and a brief description of the unresolved issue so it can be reviewed for escalation.
+intent_066,Technical Support,Could you guide me regarding a website error message?,"Note the error message, refresh the page and try again. Contact customer support if the problem persists."
+intent_001,Orders and Delivery,I want to know about a delayed order.,Your order may be delayed because of processing or transportation issues. Check the tracking page for the latest update.
+intent_050,Complaints,Can you help me with poor customer service?,We are sorry to hear about your experience. Please share the details of your issue with customer support so it can be reviewed.
+intent_003,Orders and Delivery,What is the process for change my delivery address?,Address changes may only be possible before an order is dispatched. Contact customer support with your order details.
+intent_023,Payments and Billing,Could you guide me regarding a payment receipt?,You can check your order details or registered email for the payment receipt.
+intent_030,Account and Login,I want to know about reset my password.,Select Forgot Password on the login page and follow the instructions to reset your password.
+intent_038,Account and Login,I need help with suspicious account activity.,"If you notice unfamiliar activity, change your password and contact customer support immediately."
+intent_029,Payments and Billing,What should I do about a payment method issue?,Check that your payment details are correct and that your payment provider is working. You can also try another available method.
+intent_052,Complaints,Could you guide me regarding a repeated delivery delay?,We understand that repeated delays are frustrating. Please share your order details so customer support can investigate.
+intent_013,Returns and Refunds,I am facing an issue with exchange an item.,Check the order details to see whether an exchange option is available for your item.
+intent_069,Technical Support,Please tell me how to handle a slow website.,"Check your internet connection, close unnecessary browser tabs and refresh the website."
+intent_008,Orders and Delivery,Please tell me how to handle delivery instructions.,You may be able to add delivery instructions before dispatch. Check your order details or contact customer support.
+intent_057,Complaints,I am facing an issue with a damaged product complaint.,We are sorry the product arrived damaged. Please share photographs and your order details for review.
+intent_067,Technical Support,I am facing an issue with an app update problem.,"Check your internet connection and available device storage, then try updating the app again."
+intent_071,General Support,Can you help me with get help with a purchase?,Please share your order details and describe the issue so customer support can assist you.
+intent_074,General Support,What is the process for know whether my request was received?,Check your registered email or account notifications for an acknowledgement of your request.
+intent_066,Technical Support,I have a problem with a website error message.,"Note the error message, refresh the page and try again. Contact customer support if the problem persists."
+intent_018,Returns and Refunds,I am facing an issue with a missing refund.,"Check your payment history and refund status first. If the refund is still missing, contact customer support."
+intent_060,Technical Support,I want to know about a website loading problem.,Try refreshing the page and checking your internet connection. You can also try another browser.
+intent_048,Product Information,What should I do about product care instructions?,Check the product description or included documentation for care and maintenance instructions.
+intent_012,Returns and Refunds,I have a problem with a rejected return.,A return may be rejected if it does not meet the return policy. Contact customer support to understand the reason.
+intent_045,Product Information,Can you help me with product compatibility?,Review the product specifications to check compatibility. Contact customer support if you need clarification.
+intent_070,General Support,Can you help me with contact customer support?,Please use the customer support contact option available on the website or app for assistance.
+intent_066,Technical Support,I need help with a website error message.,"Note the error message, refresh the page and try again. Contact customer support if the problem persists."
+intent_047,Product Information,I want to know about product reviews.,You can read customer reviews on the product page to learn about other buyers' experiences.
+intent_039,Account and Login,What should I do about not receiving a verification code?,Check your network connection and registered contact details. Wait briefly before requesting another verification code.
+intent_025,Payments and Billing,I want to know about a cash on delivery option.,Cash on delivery availability depends on the product and delivery location. Check the options at checkout.
+intent_040,Product Information,What should I do about product availability?,Check the product page for the latest stock availability.
+intent_019,Returns and Refunds,How can I return eligibility?,"Return eligibility depends on the product category, condition and applicable return policy. Check the item's return details."
+intent_004,Orders and Delivery,How can I cancel an order?,You may be able to cancel an order before it is dispatched. Open the Orders section and check whether cancellation is available.
+intent_033,Account and Login,What should I do about update account details?,Open your account settings to view and update the personal details that can be edited.
+intent_014,Returns and Refunds,How can I a damaged item return?,Keep the damaged item and its packaging. Contact customer support with photographs and your order details.
+intent_037,Account and Login,Please tell me how to handle delete my account.,Contact customer support to request account deletion and learn about any applicable requirements.
+intent_012,Returns and Refunds,What is the process for a rejected return?,A return may be rejected if it does not meet the return policy. Contact customer support to understand the reason.
+intent_018,Returns and Refunds,I have a problem with a missing refund.,"Check your payment history and refund status first. If the refund is still missing, contact customer support."
+intent_024,Payments and Billing,What is the process for a payment confirmation?,Check your order history and payment status. A successful payment should be reflected in your order details.
+intent_042,Product Information,What should I do about product colours?,Available colours are listed on the product page. Options may vary depending on stock.
+intent_019,Returns and Refunds,What should I do about return eligibility?,"Return eligibility depends on the product category, condition and applicable return policy. Check the item's return details."
+intent_075,General Support,I want to know about give feedback.,You can share your feedback through the customer support section of the website or app.
+intent_015,Returns and Refunds,Can you help me with a wrong item?,Please report the incorrect item to customer support and provide your order details and photographs.
+intent_060,Technical Support,What is the process for a website loading problem?,Try refreshing the page and checking your internet connection. You can also try another browser.
+intent_031,Account and Login,Please tell me how to handle a forgotten email address.,Try checking previous order confirmations in your email inbox. Contact customer support if you still cannot identify your registered email.
+intent_036,Account and Login,I have a problem with verify my account.,Follow the verification instructions sent to your registered email address or phone number.
+intent_065,Technical Support,I need help with a cart not updating.,Refresh your cart and check whether the item is still available. Try adding the item again if necessary.
+intent_022,Payments and Billing,Could you guide me regarding available payment methods?,Available payment methods are displayed during checkout. Choose one of the options shown there.
+intent_077,General Support,I am facing an issue with get assistance with an order issue.,Please provide your order details and explain the issue so customer support can investigate.
+intent_061,Technical Support,Could you guide me regarding a checkout error?,"Refresh the page, check your connection and try again. If the problem continues, contact customer support with the error message."
+intent_003,Orders and Delivery,I need help with change my delivery address.,Address changes may only be possible before an order is dispatched. Contact customer support with your order details.
+intent_029,Payments and Billing,How can I a payment method issue?,Check that your payment details are correct and that your payment provider is working. You can also try another available method.
+intent_039,Account and Login,Can you help me with not receiving a verification code?,Check your network connection and registered contact details. Wait briefly before requesting another verification code.
+intent_076,General Support,Can you help me with find help on the website?,Look for the Help or Customer Support section on the website for assistance.
+intent_011,Returns and Refunds,I am facing an issue with a refund status.,You can check your refund status in the order details or payment history.
+intent_013,Returns and Refunds,Can you help me with exchange an item?,Check the order details to see whether an exchange option is available for your item.
+intent_063,Technical Support,What is the process for a search problem?,Check your spelling and try a simpler search term. You can also refresh the page.
+intent_067,Technical Support,Please tell me how to handle an app update problem.,"Check your internet connection and available device storage, then try updating the app again."
+intent_004,Orders and Delivery,Please tell me how to handle cancel an order.,You may be able to cancel an order before it is dispatched. Open the Orders section and check whether cancellation is available.
+intent_005,Orders and Delivery,I want to know about a delivery notification.,A delivery notification usually means the courier has updated the shipment status. Check your tracking details for confirmation.
+intent_063,Technical Support,Please tell me how to handle a search problem.,Check your spelling and try a simpler search term. You can also refresh the page.
+intent_019,Returns and Refunds,What is the process for return eligibility?,"Return eligibility depends on the product category, condition and applicable return policy. Check the item's return details."
+intent_077,General Support,I want to know about get assistance with an order issue.,Please provide your order details and explain the issue so customer support can investigate.
+intent_031,Account and Login,Can you help me with a forgotten email address?,Try checking previous order confirmations in your email inbox. Contact customer support if you still cannot identify your registered email.
+intent_050,Complaints,I need help with poor customer service.,We are sorry to hear about your experience. Please share the details of your issue with customer support so it can be reviewed.
+intent_019,Returns and Refunds,Can you help me with return eligibility?,"Return eligibility depends on the product category, condition and applicable return policy. Check the item's return details."
+intent_079,General Support,What should I do about know about customer support?,"Customer support can help with orders, payments, returns, accounts, product information and technical issues."
+intent_039,Account and Login,Please tell me how to handle not receiving a verification code.,Check your network connection and registered contact details. Wait briefly before requesting another verification code.
+intent_031,Account and Login,How can I a forgotten email address?,Try checking previous order confirmations in your email inbox. Contact customer support if you still cannot identify your registered email.
+intent_054,Complaints,Can you help me with incorrect product information?,Thank you for reporting this. Please share the product name and the information you believe is incorrect.
+intent_064,Technical Support,I am facing an issue with a product page error.,"Refresh the page and try opening it again. If the error continues, contact customer support."
+intent_025,Payments and Billing,I need help with a cash on delivery option.,Cash on delivery availability depends on the product and delivery location. Check the options at checkout.
+intent_057,Complaints,I want to know about a damaged product complaint.,We are sorry the product arrived damaged. Please share photographs and your order details for review.
+intent_048,Product Information,Please tell me how to handle product care instructions.,Check the product description or included documentation for care and maintenance instructions.
+intent_079,General Support,Please tell me how to handle know about customer support.,"Customer support can help with orders, payments, returns, accounts, product information and technical issues."
+intent_044,Product Information,What should I do about product warranty?,Warranty coverage depends on the product and manufacturer. Check the product details or warranty information.
+intent_046,Product Information,Could you guide me regarding product authenticity?,Review the product listing and seller information. Contact customer support if you have concerns about authenticity.
+intent_004,Orders and Delivery,What is the process for cancel an order?,You may be able to cancel an order before it is dispatched. Open the Orders section and check whether cancellation is available.
+intent_014,Returns and Refunds,Could you guide me regarding a damaged item return?,Keep the damaged item and its packaging. Contact customer support with photographs and your order details.
+intent_045,Product Information,Could you guide me regarding product compatibility?,Review the product specifications to check compatibility. Contact customer support if you need clarification.
+intent_047,Product Information,Can you help me with product reviews?,You can read customer reviews on the product page to learn about other buyers' experiences.
+intent_010,Returns and Refunds,I want to know about return an item.,"Open the Orders section, select the item and check whether the return option is available under the return policy."
+intent_043,Product Information,How can I product sizes?,Check the size options and size guide on the product page before placing your order.
+intent_037,Account and Login,Could you guide me regarding delete my account?,Contact customer support to request account deletion and learn about any applicable requirements.
+intent_054,Complaints,I am facing an issue with incorrect product information.,Thank you for reporting this. Please share the product name and the information you believe is incorrect.
+intent_068,Technical Support,I am facing an issue with a notification problem.,Check your device notification settings and the notification permissions for the app.
+intent_033,Account and Login,Please tell me how to handle update account details.,Open your account settings to view and update the personal details that can be edited.
+intent_035,Account and Login,Please tell me how to handle a login problem.,"Check your email address and password, then try resetting your password if the problem continues."
+intent_071,General Support,I want to know about get help with a purchase.,Please share your order details and describe the issue so customer support can assist you.
+intent_071,General Support,How can I get help with a purchase?,Please share your order details and describe the issue so customer support can assist you.
+intent_076,General Support,I have a problem with find help on the website.,Look for the Help or Customer Support section on the website for assistance.
+intent_044,Product Information,What is the process for product warranty?,Warranty coverage depends on the product and manufacturer. Check the product details or warranty information.
+intent_010,Returns and Refunds,I need help with return an item.,"Open the Orders section, select the item and check whether the return option is available under the return policy."
+intent_011,Returns and Refunds,Please tell me how to handle a refund status.,You can check your refund status in the order details or payment history.
+intent_045,Product Information,I want to know about product compatibility.,Review the product specifications to check compatibility. Contact customer support if you need clarification.
+intent_048,Product Information,I am facing an issue with product care instructions.,Check the product description or included documentation for care and maintenance instructions.
+intent_040,Product Information,How can I product availability?,Check the product page for the latest stock availability.
+intent_017,Returns and Refunds,I need help with a return pickup.,You can check the return pickup status in your order details if a pickup has been scheduled.
+intent_043,Product Information,What is the process for product sizes?,Check the size options and size guide on the product page before placing your order.
+intent_004,Orders and Delivery,What should I do about cancel an order?,You may be able to cancel an order before it is dispatched. Open the Orders section and check whether cancellation is available.
+intent_008,Orders and Delivery,I want to know about delivery instructions.,You may be able to add delivery instructions before dispatch. Check your order details or contact customer support.
+intent_053,Complaints,What should I do about an unresolved complaint?,Please provide your previous complaint reference so customer support can review the matter.
+intent_030,Account and Login,Could you guide me regarding reset my password?,Select Forgot Password on the login page and follow the instructions to reset your password.
+intent_044,Product Information,Could you guide me regarding product warranty?,Warranty coverage depends on the product and manufacturer. Check the product details or warranty information.
+intent_026,Payments and Billing,I am facing an issue with an incorrect charge.,Please compare the charge with your order total and contact customer support with the transaction reference.
+intent_052,Complaints,I have a problem with a repeated delivery delay.,We understand that repeated delays are frustrating. Please share your order details so customer support can investigate.
+intent_072,General Support,Could you guide me regarding find information about an order?,You can find order information in the Orders section of your account.
+intent_016,Returns and Refunds,I have a problem with a refund for a cancelled order.,"If your cancellation is approved, the refund process will depend on the payment method and applicable policy."
+intent_029,Payments and Billing,I have a problem with a payment method issue.,Check that your payment details are correct and that your payment provider is working. You can also try another available method.
+intent_036,Account and Login,Please tell me how to handle verify my account.,Follow the verification instructions sent to your registered email address or phone number.
+intent_068,Technical Support,Can you help me with a notification problem?,Check your device notification settings and the notification permissions for the app.
+intent_015,Returns and Refunds,Please tell me how to handle a wrong item.,Please report the incorrect item to customer support and provide your order details and photographs.
+intent_050,Complaints,I want to know about poor customer service.,We are sorry to hear about your experience. Please share the details of your issue with customer support so it can be reviewed.
+intent_020,Payments and Billing,Could you guide me regarding a failed payment?,"Check whether money was deducted from your account. If it was, contact customer support with the transaction details."
+intent_051,Complaints,I am facing an issue with a rude delivery experience.,We apologise for the unpleasant experience. Please provide the order details and describe what happened so the complaint can be reviewed.
+intent_078,General Support,I want to know about understand the return policy.,Return conditions depend on the product category and applicable policy. Check the return information on the product page.
+intent_051,Complaints,Please tell me how to handle a rude delivery experience.,We apologise for the unpleasant experience. Please provide the order details and describe what happened so the complaint can be reviewed.
+intent_021,Payments and Billing,Please tell me how to handle a duplicate payment.,"If you believe you were charged twice, keep both transaction references and contact customer support."
+intent_063,Technical Support,Can you help me with a search problem?,Check your spelling and try a simpler search term. You can also refresh the page.
+intent_061,Technical Support,What is the process for a checkout error?,"Refresh the page, check your connection and try again. If the problem continues, contact customer support with the error message."
+intent_015,Returns and Refunds,I need help with a wrong item.,Please report the incorrect item to customer support and provide your order details and photographs.
+intent_048,Product Information,Could you guide me regarding product care instructions?,Check the product description or included documentation for care and maintenance instructions.
+intent_070,General Support,I want to know about contact customer support.,Please use the customer support contact option available on the website or app for assistance.
+intent_020,Payments and Billing,What is the process for a failed payment?,"Check whether money was deducted from your account. If it was, contact customer support with the transaction details."
+intent_051,Complaints,I want to know about a rude delivery experience.,We apologise for the unpleasant experience. Please provide the order details and describe what happened so the complaint can be reviewed.
+intent_044,Product Information,I want to know about product warranty.,Warranty coverage depends on the product and manufacturer. Check the product details or warranty information.
+intent_042,Product Information,I have a problem with product colours.,Available colours are listed on the product page. Options may vary depending on stock.
+intent_006,Orders and Delivery,What should I do about a damaged package?,"If your package arrives damaged, keep the packaging and contact customer support with photographs and your order details."
+intent_056,Complaints,What is the process for a billing complaint?,Please provide the order number and transaction details so customer support can review the billing issue.
+intent_032,Account and Login,I need help with a locked account.,Your account may be temporarily restricted for security reasons. Contact customer support for assistance.
+intent_032,Account and Login,Could you guide me regarding a locked account?,Your account may be temporarily restricted for security reasons. Contact customer support for assistance.
+intent_037,Account and Login,Can you help me with delete my account?,Contact customer support to request account deletion and learn about any applicable requirements.
+intent_036,Account and Login,I am facing an issue with verify my account.,Follow the verification instructions sent to your registered email address or phone number.
+intent_053,Complaints,Could you guide me regarding an unresolved complaint?,Please provide your previous complaint reference so customer support can review the matter.
+intent_059,Complaints,I have a problem with escalate an issue.,Please share your previous complaint reference and a brief description of the unresolved issue so it can be reviewed for escalation.
+intent_026,Payments and Billing,I want to know about an incorrect charge.,Please compare the charge with your order total and contact customer support with the transaction reference.
+intent_062,Technical Support,Please tell me how to handle an app crashing.,"Try restarting the app and checking for updates. If the issue continues, contact customer support with your device details."
+intent_030,Account and Login,I am facing an issue with reset my password.,Select Forgot Password on the login page and follow the instructions to reset your password.
+intent_039,Account and Login,I want to know about not receiving a verification code.,Check your network connection and registered contact details. Wait briefly before requesting another verification code.
+intent_013,Returns and Refunds,How can I exchange an item?,Check the order details to see whether an exchange option is available for your item.
+intent_009,Orders and Delivery,Could you guide me regarding the estimated delivery date?,You can find the estimated delivery date in the tracking section of your order.
+intent_029,Payments and Billing,Please tell me how to handle a payment method issue.,Check that your payment details are correct and that your payment provider is working. You can also try another available method.
+intent_019,Returns and Refunds,Could you guide me regarding return eligibility?,"Return eligibility depends on the product category, condition and applicable return policy. Check the item's return details."
+intent_067,Technical Support,What should I do about an app update problem?,"Check your internet connection and available device storage, then try updating the app again."
+intent_026,Payments and Billing,I need help with an incorrect charge.,Please compare the charge with your order total and contact customer support with the transaction reference.
+intent_078,General Support,How can I understand the return policy?,Return conditions depend on the product category and applicable policy. Check the return information on the product page.
+intent_046,Product Information,I want to know about product authenticity.,Review the product listing and seller information. Contact customer support if you have concerns about authenticity.
+intent_017,Returns and Refunds,I want to know about a return pickup.,You can check the return pickup status in your order details if a pickup has been scheduled.
+intent_051,Complaints,What should I do about a rude delivery experience?,We apologise for the unpleasant experience. Please provide the order details and describe what happened so the complaint can be reviewed.
+intent_063,Technical Support,I have a problem with a search problem.,Check your spelling and try a simpler search term. You can also refresh the page.
+intent_046,Product Information,I need help with product authenticity.,Review the product listing and seller information. Contact customer support if you have concerns about authenticity.
+intent_055,Complaints,What is the process for a missing item complaint?,We are sorry about the missing item. Please share your order details so the issue can be investigated.
+intent_068,Technical Support,Please tell me how to handle a notification problem.,Check your device notification settings and the notification permissions for the app.
+intent_029,Payments and Billing,Could you guide me regarding a payment method issue?,Check that your payment details are correct and that your payment provider is working. You can also try another available method.
+intent_035,Account and Login,How can I a login problem?,"Check your email address and password, then try resetting your password if the problem continues."
+intent_050,Complaints,What should I do about poor customer service?,We are sorry to hear about your experience. Please share the details of your issue with customer support so it can be reviewed.
+intent_041,Product Information,What is the process for product specifications?,"The product page contains the available specifications, features and description."
+intent_001,Orders and Delivery,I have a problem with a delayed order.,Your order may be delayed because of processing or transportation issues. Check the tracking page for the latest update.
+intent_078,General Support,Please tell me how to handle understand the return policy.,Return conditions depend on the product category and applicable policy. Check the return information on the product page.
+intent_069,Technical Support,What should I do about a slow website?,"Check your internet connection, close unnecessary browser tabs and refresh the website."
+intent_046,Product Information,How can I product authenticity?,Review the product listing and seller information. Contact customer support if you have concerns about authenticity.
+intent_053,Complaints,How can I an unresolved complaint?,Please provide your previous complaint reference so customer support can review the matter.
+intent_047,Product Information,Please tell me how to handle product reviews.,You can read customer reviews on the product page to learn about other buyers' experiences.
+intent_032,Account and Login,I am facing an issue with a locked account.,Your account may be temporarily restricted for security reasons. Contact customer support for assistance.
+intent_044,Product Information,Can you help me with product warranty?,Warranty coverage depends on the product and manufacturer. Check the product details or warranty information.
+intent_068,Technical Support,How can I a notification problem?,Check your device notification settings and the notification permissions for the app.
+intent_052,Complaints,Please tell me how to handle a repeated delivery delay.,We understand that repeated delays are frustrating. Please share your order details so customer support can investigate.
+intent_020,Payments and Billing,I have a problem with a failed payment.,"Check whether money was deducted from your account. If it was, contact customer support with the transaction details."
+intent_009,Orders and Delivery,I am facing an issue with the estimated delivery date.,You can find the estimated delivery date in the tracking section of your order.
+intent_040,Product Information,Could you guide me regarding product availability?,Check the product page for the latest stock availability.
+intent_062,Technical Support,How can I an app crashing?,"Try restarting the app and checking for updates. If the issue continues, contact customer support with your device details."
+intent_011,Returns and Refunds,I want to know about a refund status.,You can check your refund status in the order details or payment history.
+intent_063,Technical Support,How can I a search problem?,Check your spelling and try a simpler search term. You can also refresh the page.
+intent_017,Returns and Refunds,What is the process for a return pickup?,You can check the return pickup status in your order details if a pickup has been scheduled.
+intent_058,Complaints,I have a problem with feedback about the service.,Thank you for your feedback. We appreciate you taking the time to share your experience.
+intent_010,Returns and Refunds,Can you help me with return an item?,"Open the Orders section, select the item and check whether the return option is available under the return policy."
+intent_011,Returns and Refunds,What should I do about a refund status?,You can check your refund status in the order details or payment history.
+intent_024,Payments and Billing,How can I a payment confirmation?,Check your order history and payment status. A successful payment should be reflected in your order details.
+intent_062,Technical Support,I need help with an app crashing.,"Try restarting the app and checking for updates. If the issue continues, contact customer support with your device details."
+intent_019,Returns and Refunds,Please tell me how to handle return eligibility.,"Return eligibility depends on the product category, condition and applicable return policy. Check the item's return details."
+intent_055,Complaints,Please tell me how to handle a missing item complaint.,We are sorry about the missing item. Please share your order details so the issue can be investigated.
+intent_072,General Support,I am facing an issue with find information about an order.,You can find order information in the Orders section of your account.
+intent_013,Returns and Refunds,I want to know about exchange an item.,Check the order details to see whether an exchange option is available for your item.
+intent_077,General Support,I need help with get assistance with an order issue.,Please provide your order details and explain the issue so customer support can investigate.
+intent_046,Product Information,I am facing an issue with product authenticity.,Review the product listing and seller information. Contact customer support if you have concerns about authenticity.
+intent_021,Payments and Billing,How can I a duplicate payment?,"If you believe you were charged twice, keep both transaction references and contact customer support."
+intent_065,Technical Support,Could you guide me regarding a cart not updating?,Refresh your cart and check whether the item is still available. Try adding the item again if necessary.
+intent_009,Orders and Delivery,I need help with the estimated delivery date.,You can find the estimated delivery date in the tracking section of your order.
+intent_001,Orders and Delivery,Can you help me with a delayed order?,Your order may be delayed because of processing or transportation issues. Check the tracking page for the latest update.
+intent_021,Payments and Billing,I need help with a duplicate payment.,"If you believe you were charged twice, keep both transaction references and contact customer support."
+intent_009,Orders and Delivery,How can I the estimated delivery date?,You can find the estimated delivery date in the tracking section of your order.
+intent_008,Orders and Delivery,What should I do about delivery instructions?,You may be able to add delivery instructions before dispatch. Check your order details or contact customer support.
+intent_012,Returns and Refunds,I need help with a rejected return.,A return may be rejected if it does not meet the return policy. Contact customer support to understand the reason.
+intent_041,Product Information,Please tell me how to handle product specifications.,"The product page contains the available specifications, features and description."
+intent_055,Complaints,I want to know about a missing item complaint.,We are sorry about the missing item. Please share your order details so the issue can be investigated.
+intent_020,Payments and Billing,I am facing an issue with a failed payment.,"Check whether money was deducted from your account. If it was, contact customer support with the transaction details."
+intent_028,Payments and Billing,I want to know about an invoice.,You can look for the invoice in your order details or registered email.
+intent_018,Returns and Refunds,I need help with a missing refund.,"Check your payment history and refund status first. If the refund is still missing, contact customer support."
+intent_005,Orders and Delivery,Can you help me with a delivery notification?,A delivery notification usually means the courier has updated the shipment status. Check your tracking details for confirmation.
+intent_042,Product Information,Could you guide me regarding product colours?,Available colours are listed on the product page. Options may vary depending on stock.
+intent_074,General Support,I have a problem with know whether my request was received.,Check your registered email or account notifications for an acknowledgement of your request.
+intent_034,Account and Login,What is the process for change my phone number?,Check your account settings for the option to update your registered phone number.
+intent_041,Product Information,I need help with product specifications.,"The product page contains the available specifications, features and description."
+intent_018,Returns and Refunds,What should I do about a missing refund?,"Check your payment history and refund status first. If the refund is still missing, contact customer support."
+intent_079,General Support,What is the process for know about customer support?,"Customer support can help with orders, payments, returns, accounts, product information and technical issues."
+intent_018,Returns and Refunds,I want to know about a missing refund.,"Check your payment history and refund status first. If the refund is still missing, contact customer support."
+intent_015,Returns and Refunds,Could you guide me regarding a wrong item?,Please report the incorrect item to customer support and provide your order details and photographs.
+intent_058,Complaints,I want to know about feedback about the service.,Thank you for your feedback. We appreciate you taking the time to share your experience.
+intent_058,Complaints,I am facing an issue with feedback about the service.,Thank you for your feedback. We appreciate you taking the time to share your experience.
+intent_075,General Support,Could you guide me regarding give feedback?,You can share your feedback through the customer support section of the website or app.
+intent_007,Orders and Delivery,Please tell me how to handle a partial delivery.,"Please check whether the items were shipped separately. If an item is still missing, contact customer support with your order details."
+intent_074,General Support,What should I do about know whether my request was received?,Check your registered email or account notifications for an acknowledgement of your request.
+intent_047,Product Information,I have a problem with product reviews.,You can read customer reviews on the product page to learn about other buyers' experiences.
+intent_044,Product Information,How can I product warranty?,Warranty coverage depends on the product and manufacturer. Check the product details or warranty information.
+intent_001,Orders and Delivery,I am facing an issue with a delayed order.,Your order may be delayed because of processing or transportation issues. Check the tracking page for the latest update.
+intent_027,Payments and Billing,What is the process for a discount not applied?,"Check the offer conditions, expiry date and minimum purchase requirements before applying the discount again."
+intent_007,Orders and Delivery,I want to know about a partial delivery.,"Please check whether the items were shipped separately. If an item is still missing, contact customer support with your order details."
+intent_035,Account and Login,What should I do about a login problem?,"Check your email address and password, then try resetting your password if the problem continues."
+intent_003,Orders and Delivery,I am facing an issue with change my delivery address.,Address changes may only be possible before an order is dispatched. Contact customer support with your order details.
+intent_069,Technical Support,I am facing an issue with a slow website.,"Check your internet connection, close unnecessary browser tabs and refresh the website."
+intent_042,Product Information,I am facing an issue with product colours.,Available colours are listed on the product page. Options may vary depending on stock.
+intent_028,Payments and Billing,Could you guide me regarding an invoice?,You can look for the invoice in your order details or registered email.
+intent_052,Complaints,I am facing an issue with a repeated delivery delay.,We understand that repeated delays are frustrating. Please share your order details so customer support can investigate.
+intent_036,Account and Login,I need help with verify my account.,Follow the verification instructions sent to your registered email address or phone number.
+intent_028,Payments and Billing,Can you help me with an invoice?,You can look for the invoice in your order details or registered email.
+intent_022,Payments and Billing,I want to know about available payment methods.,Available payment methods are displayed during checkout. Choose one of the options shown there.
+intent_071,General Support,What is the process for get help with a purchase?,Please share your order details and describe the issue so customer support can assist you.
+intent_008,Orders and Delivery,Can you help me with delivery instructions?,You may be able to add delivery instructions before dispatch. Check your order details or contact customer support.
+intent_013,Returns and Refunds,I have a problem with exchange an item.,Check the order details to see whether an exchange option is available for your item.
+intent_032,Account and Login,I want to know about a locked account.,Your account may be temporarily restricted for security reasons. Contact customer support for assistance.
+intent_006,Orders and Delivery,I want to know about a damaged package.,"If your package arrives damaged, keep the packaging and contact customer support with photographs and your order details."
+intent_053,Complaints,Can you help me with an unresolved complaint?,Please provide your previous complaint reference so customer support can review the matter.
+intent_000,Orders and Delivery,I need help with track my order.,You can track your order from the Orders section of your account. Select the order to view its latest status.
+intent_002,Orders and Delivery,Can you help me with a missing order?,"Please check the delivery status and confirm the delivery address. If the order is marked delivered but is missing, contact customer support."
+intent_066,Technical Support,What is the process for a website error message?,"Note the error message, refresh the page and try again. Contact customer support if the problem persists."
+intent_060,Technical Support,How can I a website loading problem?,Try refreshing the page and checking your internet connection. You can also try another browser.
+intent_040,Product Information,I want to know about product availability.,Check the product page for the latest stock availability.
+intent_004,Orders and Delivery,Could you guide me regarding cancel an order?,You may be able to cancel an order before it is dispatched. Open the Orders section and check whether cancellation is available.
+intent_002,Orders and Delivery,I want to know about a missing order.,"Please check the delivery status and confirm the delivery address. If the order is marked delivered but is missing, contact customer support."
+intent_060,Technical Support,I am facing an issue with a website loading problem.,Try refreshing the page and checking your internet connection. You can also try another browser.
+intent_070,General Support,Could you guide me regarding contact customer support?,Please use the customer support contact option available on the website or app for assistance.
+intent_025,Payments and Billing,I am facing an issue with a cash on delivery option.,Cash on delivery availability depends on the product and delivery location. Check the options at checkout.
+intent_055,Complaints,Could you guide me regarding a missing item complaint?,We are sorry about the missing item. Please share your order details so the issue can be investigated.
+intent_032,Account and Login,I have a problem with a locked account.,Your account may be temporarily restricted for security reasons. Contact customer support for assistance.
+intent_035,Account and Login,I need help with a login problem.,"Check your email address and password, then try resetting your password if the problem continues."
+intent_068,Technical Support,What should I do about a notification problem?,Check your device notification settings and the notification permissions for the app.
+intent_070,General Support,What is the process for contact customer support?,Please use the customer support contact option available on the website or app for assistance.
+intent_075,General Support,I need help with give feedback.,You can share your feedback through the customer support section of the website or app.
+intent_010,Returns and Refunds,Could you guide me regarding return an item?,"Open the Orders section, select the item and check whether the return option is available under the return policy."
+intent_030,Account and Login,What is the process for reset my password?,Select Forgot Password on the login page and follow the instructions to reset your password.
+intent_014,Returns and Refunds,I have a problem with a damaged item return.,Keep the damaged item and its packaging. Contact customer support with photographs and your order details.
+intent_013,Returns and Refunds,What is the process for exchange an item?,Check the order details to see whether an exchange option is available for your item.
+intent_007,Orders and Delivery,What is the process for a partial delivery?,"Please check whether the items were shipped separately. If an item is still missing, contact customer support with your order details."
+intent_042,Product Information,Please tell me how to handle product colours.,Available colours are listed on the product page. Options may vary depending on stock.
+intent_038,Account and Login,How can I suspicious account activity?,"If you notice unfamiliar activity, change your password and contact customer support immediately."
+intent_005,Orders and Delivery,I have a problem with a delivery notification.,A delivery notification usually means the courier has updated the shipment status. Check your tracking details for confirmation.
+intent_063,Technical Support,I am facing an issue with a search problem.,Check your spelling and try a simpler search term. You can also refresh the page.
+intent_073,General Support,What is the process for understand the shopping process?,"Choose a product, add it to your cart, provide your delivery details and complete checkout using an available payment method."
+intent_006,Orders and Delivery,I am facing an issue with a damaged package.,"If your package arrives damaged, keep the packaging and contact customer support with photographs and your order details."
+intent_005,Orders and Delivery,What should I do about a delivery notification?,A delivery notification usually means the courier has updated the shipment status. Check your tracking details for confirmation.
+intent_033,Account and Login,What is the process for update account details?,Open your account settings to view and update the personal details that can be edited.
+intent_070,General Support,I am facing an issue with contact customer support.,Please use the customer support contact option available on the website or app for assistance.
+intent_028,Payments and Billing,What should I do about an invoice?,You can look for the invoice in your order details or registered email.
+intent_041,Product Information,I am facing an issue with product specifications.,"The product page contains the available specifications, features and description."
+intent_034,Account and Login,I need help with change my phone number.,Check your account settings for the option to update your registered phone number.
+intent_045,Product Information,I have a problem with product compatibility.,Review the product specifications to check compatibility. Contact customer support if you need clarification.
+intent_074,General Support,I am facing an issue with know whether my request was received.,Check your registered email or account notifications for an acknowledgement of your request.
+intent_033,Account and Login,I have a problem with update account details.,Open your account settings to view and update the personal details that can be edited.
+intent_041,Product Information,What should I do about product specifications?,"The product page contains the available specifications, features and description."
+intent_031,Account and Login,What should I do about a forgotten email address?,Try checking previous order confirmations in your email inbox. Contact customer support if you still cannot identify your registered email.
+intent_015,Returns and Refunds,I have a problem with a wrong item.,Please report the incorrect item to customer support and provide your order details and photographs.
+intent_036,Account and Login,How can I verify my account?,Follow the verification instructions sent to your registered email address or phone number.
+intent_027,Payments and Billing,I am facing an issue with a discount not applied.,"Check the offer conditions, expiry date and minimum purchase requirements before applying the discount again."
+intent_042,Product Information,I want to know about product colours.,Available colours are listed on the product page. Options may vary depending on stock.
+intent_067,Technical Support,How can I an app update problem?,"Check your internet connection and available device storage, then try updating the app again."
+intent_062,Technical Support,Can you help me with an app crashing?,"Try restarting the app and checking for updates. If the issue continues, contact customer support with your device details."
+intent_014,Returns and Refunds,Please tell me how to handle a damaged item return.,Keep the damaged item and its packaging. Contact customer support with photographs and your order details.
+intent_018,Returns and Refunds,What is the process for a missing refund?,"Check your payment history and refund status first. If the refund is still missing, contact customer support."
+intent_012,Returns and Refunds,Please tell me how to handle a rejected return.,A return may be rejected if it does not meet the return policy. Contact customer support to understand the reason.
+intent_049,Product Information,What should I do about product recommendations?,"You can compare product features, specifications and customer reviews to find an option that suits your needs."
+intent_017,Returns and Refunds,I am facing an issue with a return pickup.,You can check the return pickup status in your order details if a pickup has been scheduled.
+intent_059,Complaints,Can you help me with escalate an issue?,Please share your previous complaint reference and a brief description of the unresolved issue so it can be reviewed for escalation.
+intent_064,Technical Support,I need help with a product page error.,"Refresh the page and try opening it again. If the error continues, contact customer support."
+intent_025,Payments and Billing,What is the process for a cash on delivery option?,Cash on delivery availability depends on the product and delivery location. Check the options at checkout.
+intent_010,Returns and Refunds,What is the process for return an item?,"Open the Orders section, select the item and check whether the return option is available under the return policy."
+intent_027,Payments and Billing,Please tell me how to handle a discount not applied.,"Check the offer conditions, expiry date and minimum purchase requirements before applying the discount again."
+intent_074,General Support,I need help with know whether my request was received.,Check your registered email or account notifications for an acknowledgement of your request.
+intent_053,Complaints,I want to know about an unresolved complaint.,Please provide your previous complaint reference so customer support can review the matter.
+intent_028,Payments and Billing,I am facing an issue with an invoice.,You can look for the invoice in your order details or registered email.
+intent_031,Account and Login,I am facing an issue with a forgotten email address.,Try checking previous order confirmations in your email inbox. Contact customer support if you still cannot identify your registered email.
+intent_045,Product Information,I am facing an issue with product compatibility.,Review the product specifications to check compatibility. Contact customer support if you need clarification.
+intent_000,Orders and Delivery,I have a problem with track my order.,You can track your order from the Orders section of your account. Select the order to view its latest status.
+intent_003,Orders and Delivery,Could you guide me regarding change my delivery address?,Address changes may only be possible before an order is dispatched. Contact customer support with your order details.
+intent_038,Account and Login,I have a problem with suspicious account activity.,"If you notice unfamiliar activity, change your password and contact customer support immediately."
+intent_047,Product Information,I need help with product reviews.,You can read customer reviews on the product page to learn about other buyers' experiences.
+intent_057,Complaints,What is the process for a damaged product complaint?,We are sorry the product arrived damaged. Please share photographs and your order details for review.
+intent_015,Returns and Refunds,What should I do about a wrong item?,Please report the incorrect item to customer support and provide your order details and photographs.
+intent_033,Account and Login,How can I update account details?,Open your account settings to view and update the personal details that can be edited.
+intent_034,Account and Login,What should I do about change my phone number?,Check your account settings for the option to update your registered phone number.
+intent_078,General Support,What is the process for understand the return policy?,Return conditions depend on the product category and applicable policy. Check the return information on the product page.
+intent_020,Payments and Billing,Can you help me with a failed payment?,"Check whether money was deducted from your account. If it was, contact customer support with the transaction details."
+intent_056,Complaints,I am facing an issue with a billing complaint.,Please provide the order number and transaction details so customer support can review the billing issue.
+intent_012,Returns and Refunds,Can you help me with a rejected return?,A return may be rejected if it does not meet the return policy. Contact customer support to understand the reason.
+intent_050,Complaints,What is the process for poor customer service?,We are sorry to hear about your experience. Please share the details of your issue with customer support so it can be reviewed.
+intent_036,Account and Login,I want to know about verify my account.,Follow the verification instructions sent to your registered email address or phone number.
+intent_034,Account and Login,Can you help me with change my phone number?,Check your account settings for the option to update your registered phone number.
+intent_075,General Support,Please tell me how to handle give feedback.,You can share your feedback through the customer support section of the website or app.
+intent_013,Returns and Refunds,What should I do about exchange an item?,Check the order details to see whether an exchange option is available for your item.
+intent_066,Technical Support,Can you help me with a website error message?,"Note the error message, refresh the page and try again. Contact customer support if the problem persists."
+intent_026,Payments and Billing,Could you guide me regarding an incorrect charge?,Please compare the charge with your order total and contact customer support with the transaction reference.
+intent_028,Payments and Billing,What is the process for an invoice?,You can look for the invoice in your order details or registered email.
+intent_029,Payments and Billing,I am facing an issue with a payment method issue.,Check that your payment details are correct and that your payment provider is working. You can also try another available method.
+intent_033,Account and Login,I want to know about update account details.,Open your account settings to view and update the personal details that can be edited.
+intent_071,General Support,Could you guide me regarding get help with a purchase?,Please share your order details and describe the issue so customer support can assist you.
+intent_049,Product Information,I want to know about product recommendations.,"You can compare product features, specifications and customer reviews to find an option that suits your needs."
+intent_031,Account and Login,Could you guide me regarding a forgotten email address?,Try checking previous order confirmations in your email inbox. Contact customer support if you still cannot identify your registered email.
+intent_002,Orders and Delivery,How can I a missing order?,"Please check the delivery status and confirm the delivery address. If the order is marked delivered but is missing, contact customer support."
+intent_059,Complaints,What should I do about escalate an issue?,Please share your previous complaint reference and a brief description of the unresolved issue so it can be reviewed for escalation.
+intent_072,General Support,What is the process for find information about an order?,You can find order information in the Orders section of your account.
+intent_012,Returns and Refunds,I want to know about a rejected return.,A return may be rejected if it does not meet the return policy. Contact customer support to understand the reason.
+intent_029,Payments and Billing,I need help with a payment method issue.,Check that your payment details are correct and that your payment provider is working. You can also try another available method.
+intent_045,Product Information,Please tell me how to handle product compatibility.,Review the product specifications to check compatibility. Contact customer support if you need clarification.
+intent_048,Product Information,Can you help me with product care instructions?,Check the product description or included documentation for care and maintenance instructions.
+intent_006,Orders and Delivery,I need help with a damaged package.,"If your package arrives damaged, keep the packaging and contact customer support with photographs and your order details."
+intent_020,Payments and Billing,I want to know about a failed payment.,"Check whether money was deducted from your account. If it was, contact customer support with the transaction details."
+intent_012,Returns and Refunds,How can I a rejected return?,A return may be rejected if it does not meet the return policy. Contact customer support to understand the reason.
+intent_056,Complaints,How can I a billing complaint?,Please provide the order number and transaction details so customer support can review the billing issue.
+intent_034,Account and Login,Please tell me how to handle change my phone number.,Check your account settings for the option to update your registered phone number.
+intent_003,Orders and Delivery,I have a problem with change my delivery address.,Address changes may only be possible before an order is dispatched. Contact customer support with your order details.
+intent_030,Account and Login,I have a problem with reset my password.,Select Forgot Password on the login page and follow the instructions to reset your password.
+intent_003,Orders and Delivery,Please tell me how to handle change my delivery address.,Address changes may only be possible before an order is dispatched. Contact customer support with your order details.
+intent_053,Complaints,I have a problem with an unresolved complaint.,Please provide your previous complaint reference so customer support can review the matter.
+intent_043,Product Information,Please tell me how to handle product sizes.,Check the size options and size guide on the product page before placing your order.
+intent_004,Orders and Delivery,I need help with cancel an order.,You may be able to cancel an order before it is dispatched. Open the Orders section and check whether cancellation is available.
+intent_026,Payments and Billing,How can I an incorrect charge?,Please compare the charge with your order total and contact customer support with the transaction reference.
+intent_049,Product Information,I need help with product recommendations.,"You can compare product features, specifications and customer reviews to find an option that suits your needs."
+intent_050,Complaints,I am facing an issue with poor customer service.,We are sorry to hear about your experience. Please share the details of your issue with customer support so it can be reviewed.
+intent_062,Technical Support,I have a problem with an app crashing.,"Try restarting the app and checking for updates. If the issue continues, contact customer support with your device details."
+intent_066,Technical Support,I am facing an issue with a website error message.,"Note the error message, refresh the page and try again. Contact customer support if the problem persists."
+intent_043,Product Information,I want to know about product sizes.,Check the size options and size guide on the product page before placing your order.
+intent_074,General Support,I want to know about know whether my request was received.,Check your registered email or account notifications for an acknowledgement of your request.
+intent_065,Technical Support,Can you help me with a cart not updating?,Refresh your cart and check whether the item is still available. Try adding the item again if necessary.
+intent_024,Payments and Billing,I have a problem with a payment confirmation.,Check your order history and payment status. A successful payment should be reflected in your order details.
+intent_029,Payments and Billing,What is the process for a payment method issue?,Check that your payment details are correct and that your payment provider is working. You can also try another available method.
+intent_079,General Support,Could you guide me regarding know about customer support?,"Customer support can help with orders, payments, returns, accounts, product information and technical issues."
+intent_002,Orders and Delivery,What is the process for a missing order?,"Please check the delivery status and confirm the delivery address. If the order is marked delivered but is missing, contact customer support."
+intent_016,Returns and Refunds,How can I a refund for a cancelled order?,"If your cancellation is approved, the refund process will depend on the payment method and applicable policy."
+intent_059,Complaints,Please tell me how to handle escalate an issue.,Please share your previous complaint reference and a brief description of the unresolved issue so it can be reviewed for escalation.
+intent_055,Complaints,What should I do about a missing item complaint?,We are sorry about the missing item. Please share your order details so the issue can be investigated.
+intent_077,General Support,Could you guide me regarding get assistance with an order issue?,Please provide your order details and explain the issue so customer support can investigate.
+intent_022,Payments and Billing,Can you help me with available payment methods?,Available payment methods are displayed during checkout. Choose one of the options shown there.
+intent_030,Account and Login,What should I do about reset my password?,Select Forgot Password on the login page and follow the instructions to reset your password.
+intent_054,Complaints,Could you guide me regarding incorrect product information?,Thank you for reporting this. Please share the product name and the information you believe is incorrect.
+intent_015,Returns and Refunds,I am facing an issue with a wrong item.,Please report the incorrect item to customer support and provide your order details and photographs.
+intent_049,Product Information,I am facing an issue with product recommendations.,"You can compare product features, specifications and customer reviews to find an option that suits your needs."
+intent_077,General Support,How can I get assistance with an order issue?,Please provide your order details and explain the issue so customer support can investigate.
+intent_029,Payments and Billing,Can you help me with a payment method issue?,Check that your payment details are correct and that your payment provider is working. You can also try another available method.
+intent_046,Product Information,Please tell me how to handle product authenticity.,Review the product listing and seller information. Contact customer support if you have concerns about authenticity.
+intent_076,General Support,I want to know about find help on the website.,Look for the Help or Customer Support section on the website for assistance.
+intent_039,Account and Login,What is the process for not receiving a verification code?,Check your network connection and registered contact details. Wait briefly before requesting another verification code.
+intent_000,Orders and Delivery,Can you help me with track my order?,You can track your order from the Orders section of your account. Select the order to view its latest status.
+intent_070,General Support,I have a problem with contact customer support.,Please use the customer support contact option available on the website or app for assistance.
+intent_016,Returns and Refunds,I am facing an issue with a refund for a cancelled order.,"If your cancellation is approved, the refund process will depend on the payment method and applicable policy."
+intent_061,Technical Support,I have a problem with a checkout error.,"Refresh the page, check your connection and try again. If the problem continues, contact customer support with the error message."
+intent_069,Technical Support,I have a problem with a slow website.,"Check your internet connection, close unnecessary browser tabs and refresh the website."
+intent_021,Payments and Billing,I am facing an issue with a duplicate payment.,"If you believe you were charged twice, keep both transaction references and contact customer support."
+intent_049,Product Information,Can you help me with product recommendations?,"You can compare product features, specifications and customer reviews to find an option that suits your needs."
+intent_057,Complaints,I need help with a damaged product complaint.,We are sorry the product arrived damaged. Please share photographs and your order details for review.
+intent_056,Complaints,I have a problem with a billing complaint.,Please provide the order number and transaction details so customer support can review the billing issue.
+intent_017,Returns and Refunds,How can I a return pickup?,You can check the return pickup status in your order details if a pickup has been scheduled.
+intent_024,Payments and Billing,Can you help me with a payment confirmation?,Check your order history and payment status. A successful payment should be reflected in your order details.
+intent_078,General Support,I need help with understand the return policy.,Return conditions depend on the product category and applicable policy. Check the return information on the product page.
+intent_001,Orders and Delivery,Please tell me how to handle a delayed order.,Your order may be delayed because of processing or transportation issues. Check the tracking page for the latest update.
+intent_005,Orders and Delivery,I need help with a delivery notification.,A delivery notification usually means the courier has updated the shipment status. Check your tracking details for confirmation.
+intent_055,Complaints,I have a problem with a missing item complaint.,We are sorry about the missing item. Please share your order details so the issue can be investigated.
+intent_045,Product Information,What should I do about product compatibility?,Review the product specifications to check compatibility. Contact customer support if you need clarification.
+intent_007,Orders and Delivery,Could you guide me regarding a partial delivery?,"Please check whether the items were shipped separately. If an item is still missing, contact customer support with your order details."
+intent_025,Payments and Billing,Please tell me how to handle a cash on delivery option.,Cash on delivery availability depends on the product and delivery location. Check the options at checkout.
+intent_070,General Support,Please tell me how to handle contact customer support.,Please use the customer support contact option available on the website or app for assistance.
+intent_057,Complaints,Can you help me with a damaged product complaint?,We are sorry the product arrived damaged. Please share photographs and your order details for review.
+intent_018,Returns and Refunds,Could you guide me regarding a missing refund?,"Check your payment history and refund status first. If the refund is still missing, contact customer support."
+intent_066,Technical Support,How can I a website error message?,"Note the error message, refresh the page and try again. Contact customer support if the problem persists."
+intent_014,Returns and Refunds,What should I do about a damaged item return?,Keep the damaged item and its packaging. Contact customer support with photographs and your order details.
+intent_076,General Support,Could you guide me regarding find help on the website?,Look for the Help or Customer Support section on the website for assistance.
+intent_056,Complaints,What should I do about a billing complaint?,Please provide the order number and transaction details so customer support can review the billing issue.
+intent_073,General Support,Please tell me how to handle understand the shopping process.,"Choose a product, add it to your cart, provide your delivery details and complete checkout using an available payment method."
+intent_025,Payments and Billing,I have a problem with a cash on delivery option.,Cash on delivery availability depends on the product and delivery location. Check the options at checkout.
+intent_011,Returns and Refunds,I need help with a refund status.,You can check your refund status in the order details or payment history.
+intent_034,Account and Login,Could you guide me regarding change my phone number?,Check your account settings for the option to update your registered phone number.
+intent_041,Product Information,Can you help me with product specifications?,"The product page contains the available specifications, features and description."
+intent_006,Orders and Delivery,Can you help me with a damaged package?,"If your package arrives damaged, keep the packaging and contact customer support with photographs and your order details."
+intent_010,Returns and Refunds,How can I return an item?,"Open the Orders section, select the item and check whether the return option is available under the return policy."
+intent_005,Orders and Delivery,Please tell me how to handle a delivery notification.,A delivery notification usually means the courier has updated the shipment status. Check your tracking details for confirmation.
+intent_047,Product Information,I am facing an issue with product reviews.,You can read customer reviews on the product page to learn about other buyers' experiences.
+intent_042,Product Information,How can I product colours?,Available colours are listed on the product page. Options may vary depending on stock.
+intent_060,Technical Support,I need help with a website loading problem.,Try refreshing the page and checking your internet connection. You can also try another browser.
+intent_036,Account and Login,Can you help me with verify my account?,Follow the verification instructions sent to your registered email address or phone number.
+intent_044,Product Information,I need help with product warranty.,Warranty coverage depends on the product and manufacturer. Check the product details or warranty information.
+intent_075,General Support,Can you help me with give feedback?,You can share your feedback through the customer support section of the website or app.
+intent_009,Orders and Delivery,I want to know about the estimated delivery date.,You can find the estimated delivery date in the tracking section of your order.
+intent_019,Returns and Refunds,I have a problem with return eligibility.,"Return eligibility depends on the product category, condition and applicable return policy. Check the item's return details."
+intent_041,Product Information,I want to know about product specifications.,"The product page contains the available specifications, features and description."
+intent_058,Complaints,Please tell me how to handle feedback about the service.,Thank you for your feedback. We appreciate you taking the time to share your experience.
+intent_024,Payments and Billing,I am facing an issue with a payment confirmation.,Check your order history and payment status. A successful payment should be reflected in your order details.
+intent_048,Product Information,I have a problem with product care instructions.,Check the product description or included documentation for care and maintenance instructions.
+intent_013,Returns and Refunds,Please tell me how to handle exchange an item.,Check the order details to see whether an exchange option is available for your item.
+intent_059,Complaints,What is the process for escalate an issue?,Please share your previous complaint reference and a brief description of the unresolved issue so it can be reviewed for escalation.
+intent_021,Payments and Billing,What is the process for a duplicate payment?,"If you believe you were charged twice, keep both transaction references and contact customer support."
+intent_061,Technical Support,I need help with a checkout error.,"Refresh the page, check your connection and try again. If the problem continues, contact customer support with the error message."
+intent_028,Payments and Billing,Please tell me how to handle an invoice.,You can look for the invoice in your order details or registered email.
+intent_024,Payments and Billing,What should I do about a payment confirmation?,Check your order history and payment status. A successful payment should be reflected in your order details.
+intent_052,Complaints,I want to know about a repeated delivery delay.,We understand that repeated delays are frustrating. Please share your order details so customer support can investigate.
+intent_058,Complaints,I need help with feedback about the service.,Thank you for your feedback. We appreciate you taking the time to share your experience.
+intent_033,Account and Login,I am facing an issue with update account details.,Open your account settings to view and update the personal details that can be edited.
+intent_069,Technical Support,I want to know about a slow website.,"Check your internet connection, close unnecessary browser tabs and refresh the website."
+intent_006,Orders and Delivery,What is the process for a damaged package?,"If your package arrives damaged, keep the packaging and contact customer support with photographs and your order details."
+intent_069,Technical Support,Could you guide me regarding a slow website?,"Check your internet connection, close unnecessary browser tabs and refresh the website."
+intent_006,Orders and Delivery,How can I a damaged package?,"If your package arrives damaged, keep the packaging and contact customer support with photographs and your order details."
+intent_007,Orders and Delivery,Can you help me with a partial delivery?,"Please check whether the items were shipped separately. If an item is still missing, contact customer support with your order details."
+intent_000,Orders and Delivery,Could you guide me regarding track my order?,You can track your order from the Orders section of your account. Select the order to view its latest status.
+intent_076,General Support,I am facing an issue with find help on the website.,Look for the Help or Customer Support section on the website for assistance.
+intent_023,Payments and Billing,Please tell me how to handle a payment receipt.,You can check your order details or registered email for the payment receipt.
+intent_056,Complaints,Could you guide me regarding a billing complaint?,Please provide the order number and transaction details so customer support can review the billing issue.
+intent_002,Orders and Delivery,I need help with a missing order.,"Please check the delivery status and confirm the delivery address. If the order is marked delivered but is missing, contact customer support."
+intent_034,Account and Login,I want to know about change my phone number.,Check your account settings for the option to update your registered phone number.
+intent_068,Technical Support,I have a problem with a notification problem.,Check your device notification settings and the notification permissions for the app.
+intent_023,Payments and Billing,How can I a payment receipt?,You can check your order details or registered email for the payment receipt.
+intent_025,Payments and Billing,What should I do about a cash on delivery option?,Cash on delivery availability depends on the product and delivery location. Check the options at checkout.
+intent_012,Returns and Refunds,What should I do about a rejected return?,A return may be rejected if it does not meet the return policy. Contact customer support to understand the reason.
+intent_046,Product Information,Can you help me with product authenticity?,Review the product listing and seller information. Contact customer support if you have concerns about authenticity.
+intent_052,Complaints,What is the process for a repeated delivery delay?,We understand that repeated delays are frustrating. Please share your order details so customer support can investigate.
+intent_044,Product Information,I am facing an issue with product warranty.,Warranty coverage depends on the product and manufacturer. Check the product details or warranty information.
+intent_062,Technical Support,What is the process for an app crashing?,"Try restarting the app and checking for updates. If the issue continues, contact customer support with your device details."
+intent_067,Technical Support,Can you help me with an app update problem?,"Check your internet connection and available device storage, then try updating the app again."
+intent_031,Account and Login,What is the process for a forgotten email address?,Try checking previous order confirmations in your email inbox. Contact customer support if you still cannot identify your registered email.
+intent_020,Payments and Billing,Please tell me how to handle a failed payment.,"Check whether money was deducted from your account. If it was, contact customer support with the transaction details."
+intent_062,Technical Support,Could you guide me regarding an app crashing?,"Try restarting the app and checking for updates. If the issue continues, contact customer support with your device details."
+intent_069,Technical Support,I need help with a slow website.,"Check your internet connection, close unnecessary browser tabs and refresh the website."
+intent_043,Product Information,What should I do about product sizes?,Check the size options and size guide on the product page before placing your order.
+intent_054,Complaints,How can I incorrect product information?,Thank you for reporting this. Please share the product name and the information you believe is incorrect.
+intent_068,Technical Support,I need help with a notification problem.,Check your device notification settings and the notification permissions for the app.
+intent_016,Returns and Refunds,What is the process for a refund for a cancelled order?,"If your cancellation is approved, the refund process will depend on the payment method and applicable policy."
+intent_056,Complaints,Can you help me with a billing complaint?,Please provide the order number and transaction details so customer support can review the billing issue.
+intent_048,Product Information,I want to know about product care instructions.,Check the product description or included documentation for care and maintenance instructions.
+intent_013,Returns and Refunds,I need help with exchange an item.,Check the order details to see whether an exchange option is available for your item.
+intent_012,Returns and Refunds,I am facing an issue with a rejected return.,A return may be rejected if it does not meet the return policy. Contact customer support to understand the reason.
+intent_054,Complaints,Please tell me how to handle incorrect product information.,Thank you for reporting this. Please share the product name and the information you believe is incorrect.
+intent_007,Orders and Delivery,How can I a partial delivery?,"Please check whether the items were shipped separately. If an item is still missing, contact customer support with your order details."
+intent_049,Product Information,Could you guide me regarding product recommendations?,"You can compare product features, specifications and customer reviews to find an option that suits your needs."
+intent_008,Orders and Delivery,Could you guide me regarding delivery instructions?,You may be able to add delivery instructions before dispatch. Check your order details or contact customer support.
+intent_074,General Support,Can you help me with know whether my request was received?,Check your registered email or account notifications for an acknowledgement of your request.
+intent_069,Technical Support,How can I a slow website?,"Check your internet connection, close unnecessary browser tabs and refresh the website."
+intent_024,Payments and Billing,I want to know about a payment confirmation.,Check your order history and payment status. A successful payment should be reflected in your order details.
+intent_005,Orders and Delivery,What is the process for a delivery notification?,A delivery notification usually means the courier has updated the shipment status. Check your tracking details for confirmation.
+intent_024,Payments and Billing,Please tell me how to handle a payment confirmation.,Check your order history and payment status. A successful payment should be reflected in your order details.
+intent_031,Account and Login,I have a problem with a forgotten email address.,Try checking previous order confirmations in your email inbox. Contact customer support if you still cannot identify your registered email.
+intent_037,Account and Login,I need help with delete my account.,Contact customer support to request account deletion and learn about any applicable requirements.
+intent_064,Technical Support,Please tell me how to handle a product page error.,"Refresh the page and try opening it again. If the error continues, contact customer support."
+intent_001,Orders and Delivery,What is the process for a delayed order?,Your order may be delayed because of processing or transportation issues. Check the tracking page for the latest update.
+intent_050,Complaints,How can I poor customer service?,We are sorry to hear about your experience. Please share the details of your issue with customer support so it can be reviewed.
+intent_033,Account and Login,I need help with update account details.,Open your account settings to view and update the personal details that can be edited.
+intent_061,Technical Support,What should I do about a checkout error?,"Refresh the page, check your connection and try again. If the problem continues, contact customer support with the error message."
+intent_000,Orders and Delivery,How can I track my order?,You can track your order from the Orders section of your account. Select the order to view its latest status.
+intent_054,Complaints,What should I do about incorrect product information?,Thank you for reporting this. Please share the product name and the information you believe is incorrect.
+intent_055,Complaints,Can you help me with a missing item complaint?,We are sorry about the missing item. Please share your order details so the issue can be investigated.
+intent_016,Returns and Refunds,Please tell me how to handle a refund for a cancelled order.,"If your cancellation is approved, the refund process will depend on the payment method and applicable policy."
+intent_038,Account and Login,Can you help me with suspicious account activity?,"If you notice unfamiliar activity, change your password and contact customer support immediately."
+intent_071,General Support,What should I do about get help with a purchase?,Please share your order details and describe the issue so customer support can assist you.
+intent_077,General Support,I have a problem with get assistance with an order issue.,Please provide your order details and explain the issue so customer support can investigate.
+intent_071,General Support,I need help with get help with a purchase.,Please share your order details and describe the issue so customer support can assist you.
+intent_063,Technical Support,I want to know about a search problem.,Check your spelling and try a simpler search term. You can also refresh the page.
+intent_030,Account and Login,Please tell me how to handle reset my password.,Select Forgot Password on the login page and follow the instructions to reset your password.
+intent_010,Returns and Refunds,I am facing an issue with return an item.,"Open the Orders section, select the item and check whether the return option is available under the return policy."
+intent_051,Complaints,What is the process for a rude delivery experience?,We apologise for the unpleasant experience. Please provide the order details and describe what happened so the complaint can be reviewed.
+intent_018,Returns and Refunds,Can you help me with a missing refund?,"Check your payment history and refund status first. If the refund is still missing, contact customer support."
+intent_051,Complaints,Can you help me with a rude delivery experience?,We apologise for the unpleasant experience. Please provide the order details and describe what happened so the complaint can be reviewed.
+intent_067,Technical Support,I want to know about an app update problem.,"Check your internet connection and available device storage, then try updating the app again."
+intent_000,Orders and Delivery,What should I do about track my order?,You can track your order from the Orders section of your account. Select the order to view its latest status.
+intent_072,General Support,What should I do about find information about an order?,You can find order information in the Orders section of your account.
+intent_016,Returns and Refunds,I need help with a refund for a cancelled order.,"If your cancellation is approved, the refund process will depend on the payment method and applicable policy."
+intent_044,Product Information,Please tell me how to handle product warranty.,Warranty coverage depends on the product and manufacturer. Check the product details or warranty information.
+intent_074,General Support,How can I know whether my request was received?,Check your registered email or account notifications for an acknowledgement of your request.
+intent_079,General Support,I am facing an issue with know about customer support.,"Customer support can help with orders, payments, returns, accounts, product information and technical issues."
+intent_076,General Support,How can I find help on the website?,Look for the Help or Customer Support section on the website for assistance.
+intent_071,General Support,Please tell me how to handle get help with a purchase.,Please share your order details and describe the issue so customer support can assist you.
+intent_074,General Support,Please tell me how to handle know whether my request was received.,Check your registered email or account notifications for an acknowledgement of your request.
+intent_011,Returns and Refunds,Could you guide me regarding a refund status?,You can check your refund status in the order details or payment history.
+intent_001,Orders and Delivery,I need help with a delayed order.,Your order may be delayed because of processing or transportation issues. Check the tracking page for the latest update.
+intent_056,Complaints,I want to know about a billing complaint.,Please provide the order number and transaction details so customer support can review the billing issue.
+intent_025,Payments and Billing,Could you guide me regarding a cash on delivery option?,Cash on delivery availability depends on the product and delivery location. Check the options at checkout.
+intent_054,Complaints,I need help with incorrect product information.,Thank you for reporting this. Please share the product name and the information you believe is incorrect.
+intent_047,Product Information,What is the process for product reviews?,You can read customer reviews on the product page to learn about other buyers' experiences.
+intent_065,Technical Support,What is the process for a cart not updating?,Refresh your cart and check whether the item is still available. Try adding the item again if necessary.
+intent_039,Account and Login,How can I not receiving a verification code?,Check your network connection and registered contact details. Wait briefly before requesting another verification code.
+intent_039,Account and Login,I have a problem with not receiving a verification code.,Check your network connection and registered contact details. Wait briefly before requesting another verification code.
+intent_006,Orders and Delivery,Please tell me how to handle a damaged package.,"If your package arrives damaged, keep the packaging and contact customer support with photographs and your order details."
+intent_061,Technical Support,How can I a checkout error?,"Refresh the page, check your connection and try again. If the problem continues, contact customer support with the error message."
+intent_076,General Support,I need help with find help on the website.,Look for the Help or Customer Support section on the website for assistance.
+intent_076,General Support,What should I do about find help on the website?,Look for the Help or Customer Support section on the website for assistance.
+intent_064,Technical Support,Can you help me with a product page error?,"Refresh the page and try opening it again. If the error continues, contact customer support."
+intent_015,Returns and Refunds,I want to know about a wrong item.,Please report the incorrect item to customer support and provide your order details and photographs.
+intent_011,Returns and Refunds,Can you help me with a refund status?,You can check your refund status in the order details or payment history.
+intent_004,Orders and Delivery,I am facing an issue with cancel an order.,You may be able to cancel an order before it is dispatched. Open the Orders section and check whether cancellation is available.
+intent_009,Orders and Delivery,What should I do about the estimated delivery date?,You can find the estimated delivery date in the tracking section of your order.
+intent_050,Complaints,Please tell me how to handle poor customer service.,We are sorry to hear about your experience. Please share the details of your issue with customer support so it can be reviewed.
+intent_052,Complaints,I need help with a repeated delivery delay.,We understand that repeated delays are frustrating. Please share your order details so customer support can investigate.
+intent_014,Returns and Refunds,I need help with a damaged item return.,Keep the damaged item and its packaging. Contact customer support with photographs and your order details.
+intent_070,General Support,How can I contact customer support?,Please use the customer support contact option available on the website or app for assistance.
+intent_073,General Support,Could you guide me regarding understand the shopping process?,"Choose a product, add it to your cart, provide your delivery details and complete checkout using an available payment method."
+intent_040,Product Information,I am facing an issue with product availability.,Check the product page for the latest stock availability.
+intent_059,Complaints,Could you guide me regarding escalate an issue?,Please share your previous complaint reference and a brief description of the unresolved issue so it can be reviewed for escalation.
+intent_043,Product Information,I am facing an issue with product sizes.,Check the size options and size guide on the product page before placing your order.
+intent_059,Complaints,I am facing an issue with escalate an issue.,Please share your previous complaint reference and a brief description of the unresolved issue so it can be reviewed for escalation.
+intent_026,Payments and Billing,What is the process for an incorrect charge?,Please compare the charge with your order total and contact customer support with the transaction reference.
+intent_055,Complaints,I need help with a missing item complaint.,We are sorry about the missing item. Please share your order details so the issue can be investigated.
+intent_077,General Support,Please tell me how to handle get assistance with an order issue.,Please provide your order details and explain the issue so customer support can investigate.
+intent_025,Payments and Billing,Can you help me with a cash on delivery option?,Cash on delivery availability depends on the product and delivery location. Check the options at checkout.
+intent_079,General Support,Can you help me with know about customer support?,"Customer support can help with orders, payments, returns, accounts, product information and technical issues."
+intent_027,Payments and Billing,I need help with a discount not applied.,"Check the offer conditions, expiry date and minimum purchase requirements before applying the discount again."
+intent_014,Returns and Refunds,I want to know about a damaged item return.,Keep the damaged item and its packaging. Contact customer support with photographs and your order details.
+intent_046,Product Information,What is the process for product authenticity?,Review the product listing and seller information. Contact customer support if you have concerns about authenticity.
+intent_065,Technical Support,I am facing an issue with a cart not updating.,Refresh your cart and check whether the item is still available. Try adding the item again if necessary.
+intent_040,Product Information,Please tell me how to handle product availability.,Check the product page for the latest stock availability.
+intent_051,Complaints,I need help with a rude delivery experience.,We apologise for the unpleasant experience. Please provide the order details and describe what happened so the complaint can be reviewed.
+intent_067,Technical Support,I need help with an app update problem.,"Check your internet connection and available device storage, then try updating the app again."
+intent_021,Payments and Billing,Could you guide me regarding a duplicate payment?,"If you believe you were charged twice, keep both transaction references and contact customer support."
+intent_032,Account and Login,Can you help me with a locked account?,Your account may be temporarily restricted for security reasons. Contact customer support for assistance.
+intent_058,Complaints,How can I feedback about the service?,Thank you for your feedback. We appreciate you taking the time to share your experience.
+intent_021,Payments and Billing,I want to know about a duplicate payment.,"If you believe you were charged twice, keep both transaction references and contact customer support."
+intent_006,Orders and Delivery,Could you guide me regarding a damaged package?,"If your package arrives damaged, keep the packaging and contact customer support with photographs and your order details."
+intent_027,Payments and Billing,I have a problem with a discount not applied.,"Check the offer conditions, expiry date and minimum purchase requirements before applying the discount again."
+intent_041,Product Information,How can I product specifications?,"The product page contains the available specifications, features and description."
+intent_032,Account and Login,What should I do about a locked account?,Your account may be temporarily restricted for security reasons. Contact customer support for assistance.
+intent_078,General Support,What should I do about understand the return policy?,Return conditions depend on the product category and applicable policy. Check the return information on the product page.
+intent_023,Payments and Billing,I have a problem with a payment receipt.,You can check your order details or registered email for the payment receipt.
+intent_005,Orders and Delivery,Could you guide me regarding a delivery notification?,A delivery notification usually means the courier has updated the shipment status. Check your tracking details for confirmation.
+intent_033,Account and Login,Can you help me with update account details?,Open your account settings to view and update the personal details that can be edited.
+intent_022,Payments and Billing,I have a problem with available payment methods.,Available payment methods are displayed during checkout. Choose one of the options shown there.
+intent_057,Complaints,How can I a damaged product complaint?,We are sorry the product arrived damaged. Please share photographs and your order details for review.
+intent_065,Technical Support,Please tell me how to handle a cart not updating.,Refresh your cart and check whether the item is still available. Try adding the item again if necessary.
+intent_027,Payments and Billing,I want to know about a discount not applied.,"Check the offer conditions, expiry date and minimum purchase requirements before applying the discount again."
+intent_038,Account and Login,I am facing an issue with suspicious account activity.,"If you notice unfamiliar activity, change your password and contact customer support immediately."
+intent_047,Product Information,What should I do about product reviews?,You can read customer reviews on the product page to learn about other buyers' experiences.
+intent_016,Returns and Refunds,Could you guide me regarding a refund for a cancelled order?,"If your cancellation is approved, the refund process will depend on the payment method and applicable policy."
+intent_079,General Support,I have a problem with know about customer support.,"Customer support can help with orders, payments, returns, accounts, product information and technical issues."
+intent_054,Complaints,I want to know about incorrect product information.,Thank you for reporting this. Please share the product name and the information you believe is incorrect.
+intent_017,Returns and Refunds,Please tell me how to handle a return pickup.,You can check the return pickup status in your order details if a pickup has been scheduled.
+intent_072,General Support,Can you help me with find information about an order?,You can find order information in the Orders section of your account.
+intent_062,Technical Support,What should I do about an app crashing?,"Try restarting the app and checking for updates. If the issue continues, contact customer support with your device details."
+intent_007,Orders and Delivery,What should I do about a partial delivery?,"Please check whether the items were shipped separately. If an item is still missing, contact customer support with your order details."
+intent_066,Technical Support,What should I do about a website error message?,"Note the error message, refresh the page and try again. Contact customer support if the problem persists."
+intent_069,Technical Support,What is the process for a slow website?,"Check your internet connection, close unnecessary browser tabs and refresh the website."
+intent_027,Payments and Billing,What should I do about a discount not applied?,"Check the offer conditions, expiry date and minimum purchase requirements before applying the discount again."
+intent_068,Technical Support,I want to know about a notification problem.,Check your device notification settings and the notification permissions for the app.
+intent_021,Payments and Billing,I have a problem with a duplicate payment.,"If you believe you were charged twice, keep both transaction references and contact customer support."
+intent_036,Account and Login,What should I do about verify my account?,Follow the verification instructions sent to your registered email address or phone number.
+intent_037,Account and Login,What is the process for delete my account?,Contact customer support to request account deletion and learn about any applicable requirements.
+intent_016,Returns and Refunds,I want to know about a refund for a cancelled order.,"If your cancellation is approved, the refund process will depend on the payment method and applicable policy."
+intent_037,Account and Login,What should I do about delete my account?,Contact customer support to request account deletion and learn about any applicable requirements.
+intent_065,Technical Support,How can I a cart not updating?,Refresh your cart and check whether the item is still available. Try adding the item again if necessary.
+intent_046,Product Information,I have a problem with product authenticity.,Review the product listing and seller information. Contact customer support if you have concerns about authenticity.
+intent_079,General Support,I want to know about know about customer support.,"Customer support can help with orders, payments, returns, accounts, product information and technical issues."
+intent_075,General Support,What should I do about give feedback?,You can share your feedback through the customer support section of the website or app.
+intent_010,Returns and Refunds,What should I do about return an item?,"Open the Orders section, select the item and check whether the return option is available under the return policy."
+intent_077,General Support,What is the process for get assistance with an order issue?,Please provide your order details and explain the issue so customer support can investigate.
+intent_008,Orders and Delivery,I need help with delivery instructions.,You may be able to add delivery instructions before dispatch. Check your order details or contact customer support.
+intent_029,Payments and Billing,I want to know about a payment method issue.,Check that your payment details are correct and that your payment provider is working. You can also try another available method.
+intent_023,Payments and Billing,What should I do about a payment receipt?,You can check your order details or registered email for the payment receipt.
+intent_067,Technical Support,Could you guide me regarding an app update problem?,"Check your internet connection and available device storage, then try updating the app again."
+intent_004,Orders and Delivery,I want to know about cancel an order.,You may be able to cancel an order before it is dispatched. Open the Orders section and check whether cancellation is available.
+intent_007,Orders and Delivery,I need help with a partial delivery.,"Please check whether the items were shipped separately. If an item is still missing, contact customer support with your order details."
+intent_072,General Support,I need help with find information about an order.,You can find order information in the Orders section of your account.
+intent_019,Returns and Refunds,I want to know about return eligibility.,"Return eligibility depends on the product category, condition and applicable return policy. Check the item's return details."
+intent_059,Complaints,I need help with escalate an issue.,Please share your previous complaint reference and a brief description of the unresolved issue so it can be reviewed for escalation.
+intent_037,Account and Login,How can I delete my account?,Contact customer support to request account deletion and learn about any applicable requirements.
+intent_063,Technical Support,What should I do about a search problem?,Check your spelling and try a simpler search term. You can also refresh the page.
+intent_064,Technical Support,What should I do about a product page error?,"Refresh the page and try opening it again. If the error continues, contact customer support."
+intent_030,Account and Login,How can I reset my password?,Select Forgot Password on the login page and follow the instructions to reset your password.
+intent_056,Complaints,Please tell me how to handle a billing complaint.,Please provide the order number and transaction details so customer support can review the billing issue.
+intent_008,Orders and Delivery,How can I delivery instructions?,You may be able to add delivery instructions before dispatch. Check your order details or contact customer support.
+intent_038,Account and Login,Could you guide me regarding suspicious account activity?,"If you notice unfamiliar activity, change your password and contact customer support immediately."
+intent_012,Returns and Refunds,Could you guide me regarding a rejected return?,A return may be rejected if it does not meet the return policy. Contact customer support to understand the reason.
+intent_054,Complaints,What is the process for incorrect product information?,Thank you for reporting this. Please share the product name and the information you believe is incorrect.
+intent_047,Product Information,How can I product reviews?,You can read customer reviews on the product page to learn about other buyers' experiences.
+intent_004,Orders and Delivery,I have a problem with cancel an order.,You may be able to cancel an order before it is dispatched. Open the Orders section and check whether cancellation is available.
+intent_027,Payments and Billing,How can I a discount not applied?,"Check the offer conditions, expiry date and minimum purchase requirements before applying the discount again."
+intent_061,Technical Support,I am facing an issue with a checkout error.,"Refresh the page, check your connection and try again. If the problem continues, contact customer support with the error message."
+intent_035,Account and Login,Can you help me with a login problem?,"Check your email address and password, then try resetting your password if the problem continues."
+intent_036,Account and Login,Could you guide me regarding verify my account?,Follow the verification instructions sent to your registered email address or phone number.
+intent_009,Orders and Delivery,What is the process for the estimated delivery date?,You can find the estimated delivery date in the tracking section of your order.
+intent_038,Account and Login,What is the process for suspicious account activity?,"If you notice unfamiliar activity, change your password and contact customer support immediately."
+intent_009,Orders and Delivery,I have a problem with the estimated delivery date.,You can find the estimated delivery date in the tracking section of your order.
+intent_079,General Support,How can I know about customer support?,"Customer support can help with orders, payments, returns, accounts, product information and technical issues."
+intent_034,Account and Login,I have a problem with change my phone number.,Check your account settings for the option to update your registered phone number.
+intent_022,Payments and Billing,How can I available payment methods?,Available payment methods are displayed during checkout. Choose one of the options shown there.
+intent_015,Returns and Refunds,What is the process for a wrong item?,Please report the incorrect item to customer support and provide your order details and photographs.
+intent_076,General Support,Please tell me how to handle find help on the website.,Look for the Help or Customer Support section on the website for assistance.
+intent_034,Account and Login,I am facing an issue with change my phone number.,Check your account settings for the option to update your registered phone number.
+intent_078,General Support,I have a problem with understand the return policy.,Return conditions depend on the product category and applicable policy. Check the return information on the product page.
+intent_071,General Support,I have a problem with get help with a purchase.,Please share your order details and describe the issue so customer support can assist you.
+intent_016,Returns and Refunds,What should I do about a refund for a cancelled order?,"If your cancellation is approved, the refund process will depend on the payment method and applicable policy."
+intent_000,Orders and Delivery,I want to know about track my order.,You can track your order from the Orders section of your account. Select the order to view its latest status.
+intent_028,Payments and Billing,I have a problem with an invoice.,You can look for the invoice in your order details or registered email.
+intent_060,Technical Support,What should I do about a website loading problem?,Try refreshing the page and checking your internet connection. You can also try another browser.
+intent_045,Product Information,What is the process for product compatibility?,Review the product specifications to check compatibility. Contact customer support if you need clarification.
+intent_022,Payments and Billing,Please tell me how to handle available payment methods.,Available payment methods are displayed during checkout. Choose one of the options shown there.
+intent_042,Product Information,What is the process for product colours?,Available colours are listed on the product page. Options may vary depending on stock.
+intent_078,General Support,Could you guide me regarding understand the return policy?,Return conditions depend on the product category and applicable policy. Check the return information on the product page.
+intent_071,General Support,I am facing an issue with get help with a purchase.,Please share your order details and describe the issue so customer support can assist you.
+intent_066,Technical Support,Please tell me how to handle a website error message.,"Note the error message, refresh the page and try again. Contact customer support if the problem persists."
+intent_073,General Support,What should I do about understand the shopping process?,"Choose a product, add it to your cart, provide your delivery details and complete checkout using an available payment method."
+intent_020,Payments and Billing,What should I do about a failed payment?,"Check whether money was deducted from your account. If it was, contact customer support with the transaction details."
+intent_057,Complaints,I have a problem with a damaged product complaint.,We are sorry the product arrived damaged. Please share photographs and your order details for review.
+intent_002,Orders and Delivery,Could you guide me regarding a missing order?,"Please check the delivery status and confirm the delivery address. If the order is marked delivered but is missing, contact customer support."
+intent_061,Technical Support,I want to know about a checkout error.,"Refresh the page, check your connection and try again. If the problem continues, contact customer support with the error message."
+intent_051,Complaints,Could you guide me regarding a rude delivery experience?,We apologise for the unpleasant experience. Please provide the order details and describe what happened so the complaint can be reviewed.
+intent_023,Payments and Billing,I am facing an issue with a payment receipt.,You can check your order details or registered email for the payment receipt.
+intent_022,Payments and Billing,What should I do about available payment methods?,Available payment methods are displayed during checkout. Choose one of the options shown there.
+intent_009,Orders and Delivery,Please tell me how to handle the estimated delivery date.,You can find the estimated delivery date in the tracking section of your order.
+intent_003,Orders and Delivery,How can I change my delivery address?,Address changes may only be possible before an order is dispatched. Contact customer support with your order details.
+intent_003,Orders and Delivery,Can you help me with change my delivery address?,Address changes may only be possible before an order is dispatched. Contact customer support with your order details.
+intent_043,Product Information,Can you help me with product sizes?,Check the size options and size guide on the product page before placing your order.
+intent_060,Technical Support,I have a problem with a website loading problem.,Try refreshing the page and checking your internet connection. You can also try another browser.
+intent_008,Orders and Delivery,What is the process for delivery instructions?,You may be able to add delivery instructions before dispatch. Check your order details or contact customer support.
+intent_055,Complaints,I am facing an issue with a missing item complaint.,We are sorry about the missing item. Please share your order details so the issue can be investigated.
+intent_075,General Support,I am facing an issue with give feedback.,You can share your feedback through the customer support section of the website or app.
+intent_069,Technical Support,Can you help me with a slow website?,"Check your internet connection, close unnecessary browser tabs and refresh the website."
+intent_010,Returns and Refunds,I have a problem with return an item.,"Open the Orders section, select the item and check whether the return option is available under the return policy."
+intent_075,General Support,I have a problem with give feedback.,You can share your feedback through the customer support section of the website or app.
+intent_014,Returns and Refunds,Can you help me with a damaged item return?,Keep the damaged item and its packaging. Contact customer support with photographs and your order details.
+intent_022,Payments and Billing,I am facing an issue with available payment methods.,Available payment methods are displayed during checkout. Choose one of the options shown there.
+intent_025,Payments and Billing,How can I a cash on delivery option?,Cash on delivery availability depends on the product and delivery location. Check the options at checkout.
+intent_028,Payments and Billing,I need help with an invoice.,You can look for the invoice in your order details or registered email.
+intent_075,General Support,What is the process for give feedback?,You can share your feedback through the customer support section of the website or app.
+intent_002,Orders and Delivery,Please tell me how to handle a missing order.,"Please check the delivery status and confirm the delivery address. If the order is marked delivered but is missing, contact customer support."
+intent_011,Returns and Refunds,I have a problem with a refund status.,You can check your refund status in the order details or payment history.
+intent_065,Technical Support,I have a problem with a cart not updating.,Refresh your cart and check whether the item is still available. Try adding the item again if necessary.

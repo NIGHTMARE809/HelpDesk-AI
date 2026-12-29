@@ -1,0 +1,641 @@
+intent_id,category,question,answer
+intent_000,Orders and Delivery,Please guide me regarding tracking my order.,You can track your order from the Orders section of your account. Select the order to view its latest status.
+intent_000,Orders and Delivery,I have a question about tracking my order.,You can track your order from the Orders section of your account. Select the order to view its latest status.
+intent_000,Orders and Delivery,I need assistance with tracking my order.,You can track your order from the Orders section of your account. Select the order to view its latest status.
+intent_000,Orders and Delivery,I'm looking for help with tracking my order.,You can track your order from the Orders section of your account. Select the order to view its latest status.
+intent_000,Orders and Delivery,What should I do about tracking my order?,You can track your order from the Orders section of your account. Select the order to view its latest status.
+intent_000,Orders and Delivery,Can you explain tracking my order?,You can track your order from the Orders section of your account. Select the order to view its latest status.
+intent_000,Orders and Delivery,Could you provide more details about tracking my order?,You can track your order from the Orders section of your account. Select the order to view its latest status.
+intent_000,Orders and Delivery,Where can I find information about tracking my order?,You can track your order from the Orders section of your account. Select the order to view its latest status.
+intent_001,Orders and Delivery,I have a question about a delayed order.,Your order may be delayed because of processing or transportation issues. Check the tracking page for the latest update.
+intent_001,Orders and Delivery,What should I do about a delayed order?,Your order may be delayed because of processing or transportation issues. Check the tracking page for the latest update.
+intent_001,Orders and Delivery,I need assistance with a delayed order.,Your order may be delayed because of processing or transportation issues. Check the tracking page for the latest update.
+intent_001,Orders and Delivery,Where can I find information about a delayed order?,Your order may be delayed because of processing or transportation issues. Check the tracking page for the latest update.
+intent_001,Orders and Delivery,Could you help me with a delayed order?,Your order may be delayed because of processing or transportation issues. Check the tracking page for the latest update.
+intent_001,Orders and Delivery,I'm looking for help with a delayed order.,Your order may be delayed because of processing or transportation issues. Check the tracking page for the latest update.
+intent_001,Orders and Delivery,Please guide me regarding a delayed order.,Your order may be delayed because of processing or transportation issues. Check the tracking page for the latest update.
+intent_001,Orders and Delivery,How can I get help with a delayed order?,Your order may be delayed because of processing or transportation issues. Check the tracking page for the latest update.
+intent_002,Orders and Delivery,Please guide me regarding a missing order.,"Please check the delivery status and confirm the delivery address. If the order is marked delivered but is missing, contact customer support."
+intent_002,Orders and Delivery,What should I do about a missing order?,"Please check the delivery status and confirm the delivery address. If the order is marked delivered but is missing, contact customer support."
+intent_002,Orders and Delivery,How can I get help with a missing order?,"Please check the delivery status and confirm the delivery address. If the order is marked delivered but is missing, contact customer support."
+intent_002,Orders and Delivery,I need assistance with a missing order.,"Please check the delivery status and confirm the delivery address. If the order is marked delivered but is missing, contact customer support."
+intent_002,Orders and Delivery,Where can I find information about a missing order?,"Please check the delivery status and confirm the delivery address. If the order is marked delivered but is missing, contact customer support."
+intent_002,Orders and Delivery,Could you provide more details about a missing order?,"Please check the delivery status and confirm the delivery address. If the order is marked delivered but is missing, contact customer support."
+intent_002,Orders and Delivery,Could you help me with a missing order?,"Please check the delivery status and confirm the delivery address. If the order is marked delivered but is missing, contact customer support."
+intent_002,Orders and Delivery,Can you explain a missing order?,"Please check the delivery status and confirm the delivery address. If the order is marked delivered but is missing, contact customer support."
+intent_003,Orders and Delivery,Please guide me regarding changing my delivery address.,Address changes may only be possible before an order is dispatched. Contact customer support with your order details.
+intent_003,Orders and Delivery,I'm looking for help with changing my delivery address.,Address changes may only be possible before an order is dispatched. Contact customer support with your order details.
+intent_003,Orders and Delivery,I have a question about changing my delivery address.,Address changes may only be possible before an order is dispatched. Contact customer support with your order details.
+intent_003,Orders and Delivery,How can I get help with changing my delivery address?,Address changes may only be possible before an order is dispatched. Contact customer support with your order details.
+intent_003,Orders and Delivery,I need assistance with changing my delivery address.,Address changes may only be possible before an order is dispatched. Contact customer support with your order details.
+intent_003,Orders and Delivery,Could you provide more details about changing my delivery address?,Address changes may only be possible before an order is dispatched. Contact customer support with your order details.
+intent_003,Orders and Delivery,Could you help me with changing my delivery address?,Address changes may only be possible before an order is dispatched. Contact customer support with your order details.
+intent_003,Orders and Delivery,Where can I find information about changing my delivery address?,Address changes may only be possible before an order is dispatched. Contact customer support with your order details.
+intent_004,Orders and Delivery,Could you provide more details about cancelling an order?,You may be able to cancel an order before it is dispatched. Open the Orders section and check whether cancellation is available.
+intent_004,Orders and Delivery,Can you explain cancelling an order?,You may be able to cancel an order before it is dispatched. Open the Orders section and check whether cancellation is available.
+intent_004,Orders and Delivery,Please guide me regarding cancelling an order.,You may be able to cancel an order before it is dispatched. Open the Orders section and check whether cancellation is available.
+intent_004,Orders and Delivery,I have a question about cancelling an order.,You may be able to cancel an order before it is dispatched. Open the Orders section and check whether cancellation is available.
+intent_004,Orders and Delivery,How can I get help with cancelling an order?,You may be able to cancel an order before it is dispatched. Open the Orders section and check whether cancellation is available.
+intent_004,Orders and Delivery,I need assistance with cancelling an order.,You may be able to cancel an order before it is dispatched. Open the Orders section and check whether cancellation is available.
+intent_004,Orders and Delivery,Where can I find information about cancelling an order?,You may be able to cancel an order before it is dispatched. Open the Orders section and check whether cancellation is available.
+intent_004,Orders and Delivery,I'm looking for help with cancelling an order.,You may be able to cancel an order before it is dispatched. Open the Orders section and check whether cancellation is available.
+intent_005,Orders and Delivery,I'm looking for help with a delivery notification.,A delivery notification usually means the courier has updated the shipment status. Check your tracking details for confirmation.
+intent_005,Orders and Delivery,How can I get help with a delivery notification?,A delivery notification usually means the courier has updated the shipment status. Check your tracking details for confirmation.
+intent_005,Orders and Delivery,I have a question about a delivery notification.,A delivery notification usually means the courier has updated the shipment status. Check your tracking details for confirmation.
+intent_005,Orders and Delivery,I need assistance with a delivery notification.,A delivery notification usually means the courier has updated the shipment status. Check your tracking details for confirmation.
+intent_005,Orders and Delivery,Please guide me regarding a delivery notification.,A delivery notification usually means the courier has updated the shipment status. Check your tracking details for confirmation.
+intent_005,Orders and Delivery,What should I do about a delivery notification?,A delivery notification usually means the courier has updated the shipment status. Check your tracking details for confirmation.
+intent_005,Orders and Delivery,Could you provide more details about a delivery notification?,A delivery notification usually means the courier has updated the shipment status. Check your tracking details for confirmation.
+intent_005,Orders and Delivery,Where can I find information about a delivery notification?,A delivery notification usually means the courier has updated the shipment status. Check your tracking details for confirmation.
+intent_006,Orders and Delivery,What should I do about a damaged package?,"If your package arrives damaged, keep the packaging and contact customer support with photographs and your order details."
+intent_006,Orders and Delivery,Please guide me regarding a damaged package.,"If your package arrives damaged, keep the packaging and contact customer support with photographs and your order details."
+intent_006,Orders and Delivery,Where can I find information about a damaged package?,"If your package arrives damaged, keep the packaging and contact customer support with photographs and your order details."
+intent_006,Orders and Delivery,Could you provide more details about a damaged package?,"If your package arrives damaged, keep the packaging and contact customer support with photographs and your order details."
+intent_006,Orders and Delivery,I'm looking for help with a damaged package.,"If your package arrives damaged, keep the packaging and contact customer support with photographs and your order details."
+intent_006,Orders and Delivery,I need assistance with a damaged package.,"If your package arrives damaged, keep the packaging and contact customer support with photographs and your order details."
+intent_006,Orders and Delivery,Can you explain a damaged package?,"If your package arrives damaged, keep the packaging and contact customer support with photographs and your order details."
+intent_006,Orders and Delivery,I have a question about a damaged package.,"If your package arrives damaged, keep the packaging and contact customer support with photographs and your order details."
+intent_007,Orders and Delivery,How can I get help with a partial delivery?,"Please check whether the items were shipped separately. If an item is still missing, contact customer support with your order details."
+intent_007,Orders and Delivery,I have a question about a partial delivery.,"Please check whether the items were shipped separately. If an item is still missing, contact customer support with your order details."
+intent_007,Orders and Delivery,Could you provide more details about a partial delivery?,"Please check whether the items were shipped separately. If an item is still missing, contact customer support with your order details."
+intent_007,Orders and Delivery,Can you explain a partial delivery?,"Please check whether the items were shipped separately. If an item is still missing, contact customer support with your order details."
+intent_007,Orders and Delivery,I'm looking for help with a partial delivery.,"Please check whether the items were shipped separately. If an item is still missing, contact customer support with your order details."
+intent_007,Orders and Delivery,I need assistance with a partial delivery.,"Please check whether the items were shipped separately. If an item is still missing, contact customer support with your order details."
+intent_007,Orders and Delivery,Could you help me with a partial delivery?,"Please check whether the items were shipped separately. If an item is still missing, contact customer support with your order details."
+intent_007,Orders and Delivery,What should I do about a partial delivery?,"Please check whether the items were shipped separately. If an item is still missing, contact customer support with your order details."
+intent_008,Orders and Delivery,Can you explain delivery instructions?,You may be able to add delivery instructions before dispatch. Check your order details or contact customer support.
+intent_008,Orders and Delivery,How can I get help with delivery instructions?,You may be able to add delivery instructions before dispatch. Check your order details or contact customer support.
+intent_008,Orders and Delivery,Where can I find information about delivery instructions?,You may be able to add delivery instructions before dispatch. Check your order details or contact customer support.
+intent_008,Orders and Delivery,I'm looking for help with delivery instructions.,You may be able to add delivery instructions before dispatch. Check your order details or contact customer support.
+intent_008,Orders and Delivery,What should I do about delivery instructions?,You may be able to add delivery instructions before dispatch. Check your order details or contact customer support.
+intent_008,Orders and Delivery,Please guide me regarding delivery instructions.,You may be able to add delivery instructions before dispatch. Check your order details or contact customer support.
+intent_008,Orders and Delivery,Could you provide more details about delivery instructions?,You may be able to add delivery instructions before dispatch. Check your order details or contact customer support.
+intent_008,Orders and Delivery,I have a question about delivery instructions.,You may be able to add delivery instructions before dispatch. Check your order details or contact customer support.
+intent_009,Orders and Delivery,Where can I find information about the estimated delivery date?,You can find the estimated delivery date in the tracking section of your order.
+intent_009,Orders and Delivery,Could you provide more details about the estimated delivery date?,You can find the estimated delivery date in the tracking section of your order.
+intent_009,Orders and Delivery,Could you help me with the estimated delivery date?,You can find the estimated delivery date in the tracking section of your order.
+intent_009,Orders and Delivery,Please guide me regarding the estimated delivery date.,You can find the estimated delivery date in the tracking section of your order.
+intent_009,Orders and Delivery,I need assistance with the estimated delivery date.,You can find the estimated delivery date in the tracking section of your order.
+intent_009,Orders and Delivery,I'm looking for help with the estimated delivery date.,You can find the estimated delivery date in the tracking section of your order.
+intent_009,Orders and Delivery,Can you explain the estimated delivery date?,You can find the estimated delivery date in the tracking section of your order.
+intent_009,Orders and Delivery,I have a question about the estimated delivery date.,You can find the estimated delivery date in the tracking section of your order.
+intent_010,Returns and Refunds,I need assistance with returning an item.,"Open the Orders section, select the item and check whether the return option is available under the return policy."
+intent_010,Returns and Refunds,Could you help me with returning an item?,"Open the Orders section, select the item and check whether the return option is available under the return policy."
+intent_010,Returns and Refunds,How can I get help with returning an item?,"Open the Orders section, select the item and check whether the return option is available under the return policy."
+intent_010,Returns and Refunds,Where can I find information about returning an item?,"Open the Orders section, select the item and check whether the return option is available under the return policy."
+intent_010,Returns and Refunds,Can you explain returning an item?,"Open the Orders section, select the item and check whether the return option is available under the return policy."
+intent_010,Returns and Refunds,Please guide me regarding returning an item.,"Open the Orders section, select the item and check whether the return option is available under the return policy."
+intent_010,Returns and Refunds,I'm looking for help with returning an item.,"Open the Orders section, select the item and check whether the return option is available under the return policy."
+intent_010,Returns and Refunds,Could you provide more details about returning an item?,"Open the Orders section, select the item and check whether the return option is available under the return policy."
+intent_011,Returns and Refunds,Could you provide more details about a refund status?,You can check your refund status in the order details or payment history.
+intent_011,Returns and Refunds,How can I get help with a refund status?,You can check your refund status in the order details or payment history.
+intent_011,Returns and Refunds,Could you help me with a refund status?,You can check your refund status in the order details or payment history.
+intent_011,Returns and Refunds,Can you explain a refund status?,You can check your refund status in the order details or payment history.
+intent_011,Returns and Refunds,I'm looking for help with a refund status.,You can check your refund status in the order details or payment history.
+intent_011,Returns and Refunds,Please guide me regarding a refund status.,You can check your refund status in the order details or payment history.
+intent_011,Returns and Refunds,What should I do about a refund status?,You can check your refund status in the order details or payment history.
+intent_011,Returns and Refunds,Where can I find information about a refund status?,You can check your refund status in the order details or payment history.
+intent_012,Returns and Refunds,I have a question about a rejected return.,A return may be rejected if it does not meet the return policy. Contact customer support to understand the reason.
+intent_012,Returns and Refunds,Where can I find information about a rejected return?,A return may be rejected if it does not meet the return policy. Contact customer support to understand the reason.
+intent_012,Returns and Refunds,Could you provide more details about a rejected return?,A return may be rejected if it does not meet the return policy. Contact customer support to understand the reason.
+intent_012,Returns and Refunds,Could you help me with a rejected return?,A return may be rejected if it does not meet the return policy. Contact customer support to understand the reason.
+intent_012,Returns and Refunds,What should I do about a rejected return?,A return may be rejected if it does not meet the return policy. Contact customer support to understand the reason.
+intent_012,Returns and Refunds,Can you explain a rejected return?,A return may be rejected if it does not meet the return policy. Contact customer support to understand the reason.
+intent_012,Returns and Refunds,How can I get help with a rejected return?,A return may be rejected if it does not meet the return policy. Contact customer support to understand the reason.
+intent_012,Returns and Refunds,Please guide me regarding a rejected return.,A return may be rejected if it does not meet the return policy. Contact customer support to understand the reason.
+intent_013,Returns and Refunds,I'm looking for help with exchanging an item.,Check the order details to see whether an exchange option is available for your item.
+intent_013,Returns and Refunds,How can I get help with exchanging an item?,Check the order details to see whether an exchange option is available for your item.
+intent_013,Returns and Refunds,What should I do about exchanging an item?,Check the order details to see whether an exchange option is available for your item.
+intent_013,Returns and Refunds,I need assistance with exchanging an item.,Check the order details to see whether an exchange option is available for your item.
+intent_013,Returns and Refunds,Please guide me regarding exchanging an item.,Check the order details to see whether an exchange option is available for your item.
+intent_013,Returns and Refunds,Where can I find information about exchanging an item?,Check the order details to see whether an exchange option is available for your item.
+intent_013,Returns and Refunds,I have a question about exchanging an item.,Check the order details to see whether an exchange option is available for your item.
+intent_013,Returns and Refunds,Could you provide more details about exchanging an item?,Check the order details to see whether an exchange option is available for your item.
+intent_014,Returns and Refunds,I have a question about a damaged item return.,Keep the damaged item and its packaging. Contact customer support with photographs and your order details.
+intent_014,Returns and Refunds,Please guide me regarding a damaged item return.,Keep the damaged item and its packaging. Contact customer support with photographs and your order details.
+intent_014,Returns and Refunds,Could you provide more details about a damaged item return?,Keep the damaged item and its packaging. Contact customer support with photographs and your order details.
+intent_014,Returns and Refunds,How can I get help with a damaged item return?,Keep the damaged item and its packaging. Contact customer support with photographs and your order details.
+intent_014,Returns and Refunds,I need assistance with a damaged item return.,Keep the damaged item and its packaging. Contact customer support with photographs and your order details.
+intent_014,Returns and Refunds,What should I do about a damaged item return?,Keep the damaged item and its packaging. Contact customer support with photographs and your order details.
+intent_014,Returns and Refunds,Can you explain a damaged item return?,Keep the damaged item and its packaging. Contact customer support with photographs and your order details.
+intent_014,Returns and Refunds,Where can I find information about a damaged item return?,Keep the damaged item and its packaging. Contact customer support with photographs and your order details.
+intent_015,Returns and Refunds,I have a question about a wrong item.,Please report the incorrect item to customer support and provide your order details and photographs.
+intent_015,Returns and Refunds,I'm looking for help with a wrong item.,Please report the incorrect item to customer support and provide your order details and photographs.
+intent_015,Returns and Refunds,Where can I find information about a wrong item?,Please report the incorrect item to customer support and provide your order details and photographs.
+intent_015,Returns and Refunds,Could you help me with a wrong item?,Please report the incorrect item to customer support and provide your order details and photographs.
+intent_015,Returns and Refunds,Could you provide more details about a wrong item?,Please report the incorrect item to customer support and provide your order details and photographs.
+intent_015,Returns and Refunds,Can you explain a wrong item?,Please report the incorrect item to customer support and provide your order details and photographs.
+intent_015,Returns and Refunds,What should I do about a wrong item?,Please report the incorrect item to customer support and provide your order details and photographs.
+intent_015,Returns and Refunds,How can I get help with a wrong item?,Please report the incorrect item to customer support and provide your order details and photographs.
+intent_016,Returns and Refunds,Please guide me regarding a refund for a cancelled order.,"If your cancellation is approved, the refund process will depend on the payment method and applicable policy."
+intent_016,Returns and Refunds,Could you provide more details about a refund for a cancelled order?,"If your cancellation is approved, the refund process will depend on the payment method and applicable policy."
+intent_016,Returns and Refunds,What should I do about a refund for a cancelled order?,"If your cancellation is approved, the refund process will depend on the payment method and applicable policy."
+intent_016,Returns and Refunds,How can I get help with a refund for a cancelled order?,"If your cancellation is approved, the refund process will depend on the payment method and applicable policy."
+intent_016,Returns and Refunds,Can you explain a refund for a cancelled order?,"If your cancellation is approved, the refund process will depend on the payment method and applicable policy."
+intent_016,Returns and Refunds,I need assistance with a refund for a cancelled order.,"If your cancellation is approved, the refund process will depend on the payment method and applicable policy."
+intent_016,Returns and Refunds,Could you help me with a refund for a cancelled order?,"If your cancellation is approved, the refund process will depend on the payment method and applicable policy."
+intent_016,Returns and Refunds,I have a question about a refund for a cancelled order.,"If your cancellation is approved, the refund process will depend on the payment method and applicable policy."
+intent_017,Returns and Refunds,Where can I find information about a return pickup?,You can check the return pickup status in your order details if a pickup has been scheduled.
+intent_017,Returns and Refunds,What should I do about a return pickup?,You can check the return pickup status in your order details if a pickup has been scheduled.
+intent_017,Returns and Refunds,I have a question about a return pickup.,You can check the return pickup status in your order details if a pickup has been scheduled.
+intent_017,Returns and Refunds,I'm looking for help with a return pickup.,You can check the return pickup status in your order details if a pickup has been scheduled.
+intent_017,Returns and Refunds,Could you provide more details about a return pickup?,You can check the return pickup status in your order details if a pickup has been scheduled.
+intent_017,Returns and Refunds,Can you explain a return pickup?,You can check the return pickup status in your order details if a pickup has been scheduled.
+intent_017,Returns and Refunds,I need assistance with a return pickup.,You can check the return pickup status in your order details if a pickup has been scheduled.
+intent_017,Returns and Refunds,Could you help me with a return pickup?,You can check the return pickup status in your order details if a pickup has been scheduled.
+intent_018,Returns and Refunds,How can I get help with a missing refund?,"Check your payment history and refund status first. If the refund is still missing, contact customer support."
+intent_018,Returns and Refunds,I have a question about a missing refund.,"Check your payment history and refund status first. If the refund is still missing, contact customer support."
+intent_018,Returns and Refunds,I need assistance with a missing refund.,"Check your payment history and refund status first. If the refund is still missing, contact customer support."
+intent_018,Returns and Refunds,What should I do about a missing refund?,"Check your payment history and refund status first. If the refund is still missing, contact customer support."
+intent_018,Returns and Refunds,I'm looking for help with a missing refund.,"Check your payment history and refund status first. If the refund is still missing, contact customer support."
+intent_018,Returns and Refunds,Where can I find information about a missing refund?,"Check your payment history and refund status first. If the refund is still missing, contact customer support."
+intent_018,Returns and Refunds,Can you explain a missing refund?,"Check your payment history and refund status first. If the refund is still missing, contact customer support."
+intent_018,Returns and Refunds,Could you provide more details about a missing refund?,"Check your payment history and refund status first. If the refund is still missing, contact customer support."
+intent_019,Returns and Refunds,What should I do about return eligibility?,"Return eligibility depends on the product category, condition and applicable return policy. Check the item's return details."
+intent_019,Returns and Refunds,How can I get help with return eligibility?,"Return eligibility depends on the product category, condition and applicable return policy. Check the item's return details."
+intent_019,Returns and Refunds,Could you provide more details about return eligibility?,"Return eligibility depends on the product category, condition and applicable return policy. Check the item's return details."
+intent_019,Returns and Refunds,Could you help me with return eligibility?,"Return eligibility depends on the product category, condition and applicable return policy. Check the item's return details."
+intent_019,Returns and Refunds,I have a question about return eligibility.,"Return eligibility depends on the product category, condition and applicable return policy. Check the item's return details."
+intent_019,Returns and Refunds,Can you explain return eligibility?,"Return eligibility depends on the product category, condition and applicable return policy. Check the item's return details."
+intent_019,Returns and Refunds,Please guide me regarding return eligibility.,"Return eligibility depends on the product category, condition and applicable return policy. Check the item's return details."
+intent_019,Returns and Refunds,Where can I find information about return eligibility?,"Return eligibility depends on the product category, condition and applicable return policy. Check the item's return details."
+intent_020,Payments and Billing,Could you help me with a failed payment?,"Check whether money was deducted from your account. If it was, contact customer support with the transaction details."
+intent_020,Payments and Billing,I need assistance with a failed payment.,"Check whether money was deducted from your account. If it was, contact customer support with the transaction details."
+intent_020,Payments and Billing,Please guide me regarding a failed payment.,"Check whether money was deducted from your account. If it was, contact customer support with the transaction details."
+intent_020,Payments and Billing,How can I get help with a failed payment?,"Check whether money was deducted from your account. If it was, contact customer support with the transaction details."
+intent_020,Payments and Billing,I'm looking for help with a failed payment.,"Check whether money was deducted from your account. If it was, contact customer support with the transaction details."
+intent_020,Payments and Billing,Could you provide more details about a failed payment?,"Check whether money was deducted from your account. If it was, contact customer support with the transaction details."
+intent_020,Payments and Billing,I have a question about a failed payment.,"Check whether money was deducted from your account. If it was, contact customer support with the transaction details."
+intent_020,Payments and Billing,What should I do about a failed payment?,"Check whether money was deducted from your account. If it was, contact customer support with the transaction details."
+intent_021,Payments and Billing,I have a question about a duplicate payment.,"If you believe you were charged twice, keep both transaction references and contact customer support."
+intent_021,Payments and Billing,I need assistance with a duplicate payment.,"If you believe you were charged twice, keep both transaction references and contact customer support."
+intent_021,Payments and Billing,Please guide me regarding a duplicate payment.,"If you believe you were charged twice, keep both transaction references and contact customer support."
+intent_021,Payments and Billing,I'm looking for help with a duplicate payment.,"If you believe you were charged twice, keep both transaction references and contact customer support."
+intent_021,Payments and Billing,Could you provide more details about a duplicate payment?,"If you believe you were charged twice, keep both transaction references and contact customer support."
+intent_021,Payments and Billing,Can you explain a duplicate payment?,"If you believe you were charged twice, keep both transaction references and contact customer support."
+intent_021,Payments and Billing,Where can I find information about a duplicate payment?,"If you believe you were charged twice, keep both transaction references and contact customer support."
+intent_021,Payments and Billing,How can I get help with a duplicate payment?,"If you believe you were charged twice, keep both transaction references and contact customer support."
+intent_022,Payments and Billing,Where can I find information about available payment methods?,Available payment methods are displayed during checkout. Choose one of the options shown there.
+intent_022,Payments and Billing,What should I do about available payment methods?,Available payment methods are displayed during checkout. Choose one of the options shown there.
+intent_022,Payments and Billing,I'm looking for help with available payment methods.,Available payment methods are displayed during checkout. Choose one of the options shown there.
+intent_022,Payments and Billing,Please guide me regarding available payment methods.,Available payment methods are displayed during checkout. Choose one of the options shown there.
+intent_022,Payments and Billing,Can you explain available payment methods?,Available payment methods are displayed during checkout. Choose one of the options shown there.
+intent_022,Payments and Billing,I need assistance with available payment methods.,Available payment methods are displayed during checkout. Choose one of the options shown there.
+intent_022,Payments and Billing,Could you provide more details about available payment methods?,Available payment methods are displayed during checkout. Choose one of the options shown there.
+intent_022,Payments and Billing,Could you help me with available payment methods?,Available payment methods are displayed during checkout. Choose one of the options shown there.
+intent_023,Payments and Billing,Please guide me regarding a payment receipt.,You can check your order details or registered email for the payment receipt.
+intent_023,Payments and Billing,Could you help me with a payment receipt?,You can check your order details or registered email for the payment receipt.
+intent_023,Payments and Billing,How can I get help with a payment receipt?,You can check your order details or registered email for the payment receipt.
+intent_023,Payments and Billing,Could you provide more details about a payment receipt?,You can check your order details or registered email for the payment receipt.
+intent_023,Payments and Billing,Can you explain a payment receipt?,You can check your order details or registered email for the payment receipt.
+intent_023,Payments and Billing,Where can I find information about a payment receipt?,You can check your order details or registered email for the payment receipt.
+intent_023,Payments and Billing,What should I do about a payment receipt?,You can check your order details or registered email for the payment receipt.
+intent_023,Payments and Billing,I need assistance with a payment receipt.,You can check your order details or registered email for the payment receipt.
+intent_024,Payments and Billing,Could you provide more details about a payment confirmation?,Check your order history and payment status. A successful payment should be reflected in your order details.
+intent_024,Payments and Billing,Where can I find information about a payment confirmation?,Check your order history and payment status. A successful payment should be reflected in your order details.
+intent_024,Payments and Billing,Please guide me regarding a payment confirmation.,Check your order history and payment status. A successful payment should be reflected in your order details.
+intent_024,Payments and Billing,I need assistance with a payment confirmation.,Check your order history and payment status. A successful payment should be reflected in your order details.
+intent_024,Payments and Billing,I'm looking for help with a payment confirmation.,Check your order history and payment status. A successful payment should be reflected in your order details.
+intent_024,Payments and Billing,What should I do about a payment confirmation?,Check your order history and payment status. A successful payment should be reflected in your order details.
+intent_024,Payments and Billing,How can I get help with a payment confirmation?,Check your order history and payment status. A successful payment should be reflected in your order details.
+intent_024,Payments and Billing,Could you help me with a payment confirmation?,Check your order history and payment status. A successful payment should be reflected in your order details.
+intent_025,Payments and Billing,Could you provide more details about cash on delivery?,Cash on delivery availability depends on the product and delivery location. Check the options at checkout.
+intent_025,Payments and Billing,Where can I find information about cash on delivery?,Cash on delivery availability depends on the product and delivery location. Check the options at checkout.
+intent_025,Payments and Billing,What should I do about cash on delivery?,Cash on delivery availability depends on the product and delivery location. Check the options at checkout.
+intent_025,Payments and Billing,Can you explain cash on delivery?,Cash on delivery availability depends on the product and delivery location. Check the options at checkout.
+intent_025,Payments and Billing,I need assistance with cash on delivery.,Cash on delivery availability depends on the product and delivery location. Check the options at checkout.
+intent_025,Payments and Billing,I have a question about cash on delivery.,Cash on delivery availability depends on the product and delivery location. Check the options at checkout.
+intent_025,Payments and Billing,I'm looking for help with cash on delivery.,Cash on delivery availability depends on the product and delivery location. Check the options at checkout.
+intent_025,Payments and Billing,Could you help me with cash on delivery?,Cash on delivery availability depends on the product and delivery location. Check the options at checkout.
+intent_026,Payments and Billing,What should I do about an incorrect charge?,Please compare the charge with your order total and contact customer support with the transaction reference.
+intent_026,Payments and Billing,How can I get help with an incorrect charge?,Please compare the charge with your order total and contact customer support with the transaction reference.
+intent_026,Payments and Billing,Where can I find information about an incorrect charge?,Please compare the charge with your order total and contact customer support with the transaction reference.
+intent_026,Payments and Billing,I need assistance with an incorrect charge.,Please compare the charge with your order total and contact customer support with the transaction reference.
+intent_026,Payments and Billing,Can you explain an incorrect charge?,Please compare the charge with your order total and contact customer support with the transaction reference.
+intent_026,Payments and Billing,Could you provide more details about an incorrect charge?,Please compare the charge with your order total and contact customer support with the transaction reference.
+intent_026,Payments and Billing,Could you help me with an incorrect charge?,Please compare the charge with your order total and contact customer support with the transaction reference.
+intent_026,Payments and Billing,Please guide me regarding an incorrect charge.,Please compare the charge with your order total and contact customer support with the transaction reference.
+intent_027,Payments and Billing,I'm looking for help with a discount not applied.,"Check the offer conditions, expiry date and minimum purchase requirements before applying the discount again."
+intent_027,Payments and Billing,I need assistance with a discount not applied.,"Check the offer conditions, expiry date and minimum purchase requirements before applying the discount again."
+intent_027,Payments and Billing,I have a question about a discount not applied.,"Check the offer conditions, expiry date and minimum purchase requirements before applying the discount again."
+intent_027,Payments and Billing,Can you explain a discount not applied?,"Check the offer conditions, expiry date and minimum purchase requirements before applying the discount again."
+intent_027,Payments and Billing,Where can I find information about a discount not applied?,"Check the offer conditions, expiry date and minimum purchase requirements before applying the discount again."
+intent_027,Payments and Billing,What should I do about a discount not applied?,"Check the offer conditions, expiry date and minimum purchase requirements before applying the discount again."
+intent_027,Payments and Billing,How can I get help with a discount not applied?,"Check the offer conditions, expiry date and minimum purchase requirements before applying the discount again."
+intent_027,Payments and Billing,Could you provide more details about a discount not applied?,"Check the offer conditions, expiry date and minimum purchase requirements before applying the discount again."
+intent_028,Payments and Billing,Could you provide more details about an invoice?,You can look for the invoice in your order details or registered email.
+intent_028,Payments and Billing,What should I do about an invoice?,You can look for the invoice in your order details or registered email.
+intent_028,Payments and Billing,Where can I find information about an invoice?,You can look for the invoice in your order details or registered email.
+intent_028,Payments and Billing,How can I get help with an invoice?,You can look for the invoice in your order details or registered email.
+intent_028,Payments and Billing,I'm looking for help with an invoice.,You can look for the invoice in your order details or registered email.
+intent_028,Payments and Billing,Could you help me with an invoice?,You can look for the invoice in your order details or registered email.
+intent_028,Payments and Billing,I have a question about an invoice.,You can look for the invoice in your order details or registered email.
+intent_028,Payments and Billing,Please guide me regarding an invoice.,You can look for the invoice in your order details or registered email.
+intent_029,Payments and Billing,Could you provide more details about a payment method issue?,Check that your payment details are correct and that your payment provider is working. You can also try another available method.
+intent_029,Payments and Billing,Could you help me with a payment method issue?,Check that your payment details are correct and that your payment provider is working. You can also try another available method.
+intent_029,Payments and Billing,Please guide me regarding a payment method issue.,Check that your payment details are correct and that your payment provider is working. You can also try another available method.
+intent_029,Payments and Billing,What should I do about a payment method issue?,Check that your payment details are correct and that your payment provider is working. You can also try another available method.
+intent_029,Payments and Billing,I need assistance with a payment method issue.,Check that your payment details are correct and that your payment provider is working. You can also try another available method.
+intent_029,Payments and Billing,I have a question about a payment method issue.,Check that your payment details are correct and that your payment provider is working. You can also try another available method.
+intent_029,Payments and Billing,I'm looking for help with a payment method issue.,Check that your payment details are correct and that your payment provider is working. You can also try another available method.
+intent_029,Payments and Billing,Where can I find information about a payment method issue?,Check that your payment details are correct and that your payment provider is working. You can also try another available method.
+intent_030,Account and Login,I'm looking for help with resetting my password.,Select Forgot Password on the login page and follow the instructions to reset your password.
+intent_030,Account and Login,Can you explain resetting my password?,Select Forgot Password on the login page and follow the instructions to reset your password.
+intent_030,Account and Login,Could you provide more details about resetting my password?,Select Forgot Password on the login page and follow the instructions to reset your password.
+intent_030,Account and Login,What should I do about resetting my password?,Select Forgot Password on the login page and follow the instructions to reset your password.
+intent_030,Account and Login,Please guide me regarding resetting my password.,Select Forgot Password on the login page and follow the instructions to reset your password.
+intent_030,Account and Login,How can I get help with resetting my password?,Select Forgot Password on the login page and follow the instructions to reset your password.
+intent_030,Account and Login,Could you help me with resetting my password?,Select Forgot Password on the login page and follow the instructions to reset your password.
+intent_030,Account and Login,Where can I find information about resetting my password?,Select Forgot Password on the login page and follow the instructions to reset your password.
+intent_031,Account and Login,What should I do about a forgotten email address?,Try checking previous order confirmations in your email inbox. Contact customer support if you still cannot identify your registered email.
+intent_031,Account and Login,I have a question about a forgotten email address.,Try checking previous order confirmations in your email inbox. Contact customer support if you still cannot identify your registered email.
+intent_031,Account and Login,I need assistance with a forgotten email address.,Try checking previous order confirmations in your email inbox. Contact customer support if you still cannot identify your registered email.
+intent_031,Account and Login,I'm looking for help with a forgotten email address.,Try checking previous order confirmations in your email inbox. Contact customer support if you still cannot identify your registered email.
+intent_031,Account and Login,Could you help me with a forgotten email address?,Try checking previous order confirmations in your email inbox. Contact customer support if you still cannot identify your registered email.
+intent_031,Account and Login,Can you explain a forgotten email address?,Try checking previous order confirmations in your email inbox. Contact customer support if you still cannot identify your registered email.
+intent_031,Account and Login,Where can I find information about a forgotten email address?,Try checking previous order confirmations in your email inbox. Contact customer support if you still cannot identify your registered email.
+intent_031,Account and Login,Please guide me regarding a forgotten email address.,Try checking previous order confirmations in your email inbox. Contact customer support if you still cannot identify your registered email.
+intent_032,Account and Login,Can you explain a locked account?,Your account may be temporarily restricted for security reasons. Contact customer support for assistance.
+intent_032,Account and Login,Where can I find information about a locked account?,Your account may be temporarily restricted for security reasons. Contact customer support for assistance.
+intent_032,Account and Login,Could you provide more details about a locked account?,Your account may be temporarily restricted for security reasons. Contact customer support for assistance.
+intent_032,Account and Login,How can I get help with a locked account?,Your account may be temporarily restricted for security reasons. Contact customer support for assistance.
+intent_032,Account and Login,I have a question about a locked account.,Your account may be temporarily restricted for security reasons. Contact customer support for assistance.
+intent_032,Account and Login,Please guide me regarding a locked account.,Your account may be temporarily restricted for security reasons. Contact customer support for assistance.
+intent_032,Account and Login,What should I do about a locked account?,Your account may be temporarily restricted for security reasons. Contact customer support for assistance.
+intent_032,Account and Login,I'm looking for help with a locked account.,Your account may be temporarily restricted for security reasons. Contact customer support for assistance.
+intent_033,Account and Login,Can you explain updating account details?,Open your account settings to view and update the personal details that can be edited.
+intent_033,Account and Login,I'm looking for help with updating account details.,Open your account settings to view and update the personal details that can be edited.
+intent_033,Account and Login,Please guide me regarding updating account details.,Open your account settings to view and update the personal details that can be edited.
+intent_033,Account and Login,I need assistance with updating account details.,Open your account settings to view and update the personal details that can be edited.
+intent_033,Account and Login,Where can I find information about updating account details?,Open your account settings to view and update the personal details that can be edited.
+intent_033,Account and Login,What should I do about updating account details?,Open your account settings to view and update the personal details that can be edited.
+intent_033,Account and Login,I have a question about updating account details.,Open your account settings to view and update the personal details that can be edited.
+intent_033,Account and Login,Could you help me with updating account details?,Open your account settings to view and update the personal details that can be edited.
+intent_034,Account and Login,Please guide me regarding changing my phone number.,Check your account settings for the option to update your registered phone number.
+intent_034,Account and Login,How can I get help with changing my phone number?,Check your account settings for the option to update your registered phone number.
+intent_034,Account and Login,Could you provide more details about changing my phone number?,Check your account settings for the option to update your registered phone number.
+intent_034,Account and Login,Can you explain changing my phone number?,Check your account settings for the option to update your registered phone number.
+intent_034,Account and Login,I need assistance with changing my phone number.,Check your account settings for the option to update your registered phone number.
+intent_034,Account and Login,Could you help me with changing my phone number?,Check your account settings for the option to update your registered phone number.
+intent_034,Account and Login,I'm looking for help with changing my phone number.,Check your account settings for the option to update your registered phone number.
+intent_034,Account and Login,Where can I find information about changing my phone number?,Check your account settings for the option to update your registered phone number.
+intent_035,Account and Login,I have a question about a login problem.,"Check your email address and password, then try resetting your password if the problem continues."
+intent_035,Account and Login,What should I do about a login problem?,"Check your email address and password, then try resetting your password if the problem continues."
+intent_035,Account and Login,Can you explain a login problem?,"Check your email address and password, then try resetting your password if the problem continues."
+intent_035,Account and Login,I need assistance with a login problem.,"Check your email address and password, then try resetting your password if the problem continues."
+intent_035,Account and Login,I'm looking for help with a login problem.,"Check your email address and password, then try resetting your password if the problem continues."
+intent_035,Account and Login,Where can I find information about a login problem?,"Check your email address and password, then try resetting your password if the problem continues."
+intent_035,Account and Login,Could you provide more details about a login problem?,"Check your email address and password, then try resetting your password if the problem continues."
+intent_035,Account and Login,Could you help me with a login problem?,"Check your email address and password, then try resetting your password if the problem continues."
+intent_036,Account and Login,Please guide me regarding verifying my account.,Follow the verification instructions sent to your registered email address or phone number.
+intent_036,Account and Login,How can I get help with verifying my account?,Follow the verification instructions sent to your registered email address or phone number.
+intent_036,Account and Login,Where can I find information about verifying my account?,Follow the verification instructions sent to your registered email address or phone number.
+intent_036,Account and Login,Can you explain verifying my account?,Follow the verification instructions sent to your registered email address or phone number.
+intent_036,Account and Login,I'm looking for help with verifying my account.,Follow the verification instructions sent to your registered email address or phone number.
+intent_036,Account and Login,Could you provide more details about verifying my account?,Follow the verification instructions sent to your registered email address or phone number.
+intent_036,Account and Login,I need assistance with verifying my account.,Follow the verification instructions sent to your registered email address or phone number.
+intent_036,Account and Login,What should I do about verifying my account?,Follow the verification instructions sent to your registered email address or phone number.
+intent_037,Account and Login,Can you explain deleting my account?,Contact customer support to request account deletion and learn about any applicable requirements.
+intent_037,Account and Login,I have a question about deleting my account.,Contact customer support to request account deletion and learn about any applicable requirements.
+intent_037,Account and Login,What should I do about deleting my account?,Contact customer support to request account deletion and learn about any applicable requirements.
+intent_037,Account and Login,Could you provide more details about deleting my account?,Contact customer support to request account deletion and learn about any applicable requirements.
+intent_037,Account and Login,How can I get help with deleting my account?,Contact customer support to request account deletion and learn about any applicable requirements.
+intent_037,Account and Login,I need assistance with deleting my account.,Contact customer support to request account deletion and learn about any applicable requirements.
+intent_037,Account and Login,Please guide me regarding deleting my account.,Contact customer support to request account deletion and learn about any applicable requirements.
+intent_037,Account and Login,Could you help me with deleting my account?,Contact customer support to request account deletion and learn about any applicable requirements.
+intent_038,Account and Login,How can I get help with suspicious account activity?,"If you notice unfamiliar activity, change your password and contact customer support immediately."
+intent_038,Account and Login,I'm looking for help with suspicious account activity.,"If you notice unfamiliar activity, change your password and contact customer support immediately."
+intent_038,Account and Login,Please guide me regarding suspicious account activity.,"If you notice unfamiliar activity, change your password and contact customer support immediately."
+intent_038,Account and Login,Can you explain suspicious account activity?,"If you notice unfamiliar activity, change your password and contact customer support immediately."
+intent_038,Account and Login,Could you help me with suspicious account activity?,"If you notice unfamiliar activity, change your password and contact customer support immediately."
+intent_038,Account and Login,I need assistance with suspicious account activity.,"If you notice unfamiliar activity, change your password and contact customer support immediately."
+intent_038,Account and Login,What should I do about suspicious account activity?,"If you notice unfamiliar activity, change your password and contact customer support immediately."
+intent_038,Account and Login,I have a question about suspicious account activity.,"If you notice unfamiliar activity, change your password and contact customer support immediately."
+intent_039,Account and Login,Could you provide more details about not receiving a verification code?,Check your network connection and registered contact details. Wait briefly before requesting another verification code.
+intent_039,Account and Login,Please guide me regarding not receiving a verification code.,Check your network connection and registered contact details. Wait briefly before requesting another verification code.
+intent_039,Account and Login,Can you explain not receiving a verification code?,Check your network connection and registered contact details. Wait briefly before requesting another verification code.
+intent_039,Account and Login,I'm looking for help with not receiving a verification code.,Check your network connection and registered contact details. Wait briefly before requesting another verification code.
+intent_039,Account and Login,I need assistance with not receiving a verification code.,Check your network connection and registered contact details. Wait briefly before requesting another verification code.
+intent_039,Account and Login,I have a question about not receiving a verification code.,Check your network connection and registered contact details. Wait briefly before requesting another verification code.
+intent_039,Account and Login,What should I do about not receiving a verification code?,Check your network connection and registered contact details. Wait briefly before requesting another verification code.
+intent_039,Account and Login,Could you help me with not receiving a verification code?,Check your network connection and registered contact details. Wait briefly before requesting another verification code.
+intent_040,Product Information,Could you help me with product availability?,Check the product page for the latest stock availability.
+intent_040,Product Information,How can I get help with product availability?,Check the product page for the latest stock availability.
+intent_040,Product Information,Please guide me regarding product availability.,Check the product page for the latest stock availability.
+intent_040,Product Information,Can you explain product availability?,Check the product page for the latest stock availability.
+intent_040,Product Information,I'm looking for help with product availability.,Check the product page for the latest stock availability.
+intent_040,Product Information,I have a question about product availability.,Check the product page for the latest stock availability.
+intent_040,Product Information,What should I do about product availability?,Check the product page for the latest stock availability.
+intent_040,Product Information,Could you provide more details about product availability?,Check the product page for the latest stock availability.
+intent_041,Product Information,Can you explain product specifications?,"The product page contains the available specifications, features and description."
+intent_041,Product Information,What should I do about product specifications?,"The product page contains the available specifications, features and description."
+intent_041,Product Information,I have a question about product specifications.,"The product page contains the available specifications, features and description."
+intent_041,Product Information,I'm looking for help with product specifications.,"The product page contains the available specifications, features and description."
+intent_041,Product Information,Please guide me regarding product specifications.,"The product page contains the available specifications, features and description."
+intent_041,Product Information,How can I get help with product specifications?,"The product page contains the available specifications, features and description."
+intent_041,Product Information,Where can I find information about product specifications?,"The product page contains the available specifications, features and description."
+intent_041,Product Information,I need assistance with product specifications.,"The product page contains the available specifications, features and description."
+intent_042,Product Information,I have a question about product colours.,Available colours are listed on the product page. Options may vary depending on stock.
+intent_042,Product Information,Please guide me regarding product colours.,Available colours are listed on the product page. Options may vary depending on stock.
+intent_042,Product Information,I'm looking for help with product colours.,Available colours are listed on the product page. Options may vary depending on stock.
+intent_042,Product Information,Could you help me with product colours?,Available colours are listed on the product page. Options may vary depending on stock.
+intent_042,Product Information,I need assistance with product colours.,Available colours are listed on the product page. Options may vary depending on stock.
+intent_042,Product Information,Could you provide more details about product colours?,Available colours are listed on the product page. Options may vary depending on stock.
+intent_042,Product Information,Can you explain product colours?,Available colours are listed on the product page. Options may vary depending on stock.
+intent_042,Product Information,What should I do about product colours?,Available colours are listed on the product page. Options may vary depending on stock.
+intent_043,Product Information,I have a question about product sizes.,Check the size options and size guide on the product page before placing your order.
+intent_043,Product Information,I need assistance with product sizes.,Check the size options and size guide on the product page before placing your order.
+intent_043,Product Information,How can I get help with product sizes?,Check the size options and size guide on the product page before placing your order.
+intent_043,Product Information,Please guide me regarding product sizes.,Check the size options and size guide on the product page before placing your order.
+intent_043,Product Information,Could you provide more details about product sizes?,Check the size options and size guide on the product page before placing your order.
+intent_043,Product Information,I'm looking for help with product sizes.,Check the size options and size guide on the product page before placing your order.
+intent_043,Product Information,Where can I find information about product sizes?,Check the size options and size guide on the product page before placing your order.
+intent_043,Product Information,Can you explain product sizes?,Check the size options and size guide on the product page before placing your order.
+intent_044,Product Information,Could you provide more details about product warranty?,Warranty coverage depends on the product and manufacturer. Check the product details or warranty information.
+intent_044,Product Information,I'm looking for help with product warranty.,Warranty coverage depends on the product and manufacturer. Check the product details or warranty information.
+intent_044,Product Information,Where can I find information about product warranty?,Warranty coverage depends on the product and manufacturer. Check the product details or warranty information.
+intent_044,Product Information,Could you help me with product warranty?,Warranty coverage depends on the product and manufacturer. Check the product details or warranty information.
+intent_044,Product Information,I have a question about product warranty.,Warranty coverage depends on the product and manufacturer. Check the product details or warranty information.
+intent_044,Product Information,Please guide me regarding product warranty.,Warranty coverage depends on the product and manufacturer. Check the product details or warranty information.
+intent_044,Product Information,What should I do about product warranty?,Warranty coverage depends on the product and manufacturer. Check the product details or warranty information.
+intent_044,Product Information,I need assistance with product warranty.,Warranty coverage depends on the product and manufacturer. Check the product details or warranty information.
+intent_045,Product Information,Please guide me regarding product compatibility.,Review the product specifications to check compatibility. Contact customer support if you need clarification.
+intent_045,Product Information,I need assistance with product compatibility.,Review the product specifications to check compatibility. Contact customer support if you need clarification.
+intent_045,Product Information,What should I do about product compatibility?,Review the product specifications to check compatibility. Contact customer support if you need clarification.
+intent_045,Product Information,Where can I find information about product compatibility?,Review the product specifications to check compatibility. Contact customer support if you need clarification.
+intent_045,Product Information,Could you provide more details about product compatibility?,Review the product specifications to check compatibility. Contact customer support if you need clarification.
+intent_045,Product Information,I have a question about product compatibility.,Review the product specifications to check compatibility. Contact customer support if you need clarification.
+intent_045,Product Information,I'm looking for help with product compatibility.,Review the product specifications to check compatibility. Contact customer support if you need clarification.
+intent_045,Product Information,How can I get help with product compatibility?,Review the product specifications to check compatibility. Contact customer support if you need clarification.
+intent_046,Product Information,Can you explain product authenticity?,Review the product listing and seller information. Contact customer support if you have concerns about authenticity.
+intent_046,Product Information,I need assistance with product authenticity.,Review the product listing and seller information. Contact customer support if you have concerns about authenticity.
+intent_046,Product Information,Could you provide more details about product authenticity?,Review the product listing and seller information. Contact customer support if you have concerns about authenticity.
+intent_046,Product Information,Please guide me regarding product authenticity.,Review the product listing and seller information. Contact customer support if you have concerns about authenticity.
+intent_046,Product Information,Could you help me with product authenticity?,Review the product listing and seller information. Contact customer support if you have concerns about authenticity.
+intent_046,Product Information,What should I do about product authenticity?,Review the product listing and seller information. Contact customer support if you have concerns about authenticity.
+intent_046,Product Information,How can I get help with product authenticity?,Review the product listing and seller information. Contact customer support if you have concerns about authenticity.
+intent_046,Product Information,I'm looking for help with product authenticity.,Review the product listing and seller information. Contact customer support if you have concerns about authenticity.
+intent_047,Product Information,Could you provide more details about product reviews?,You can read customer reviews on the product page to learn about other buyers' experiences.
+intent_047,Product Information,Can you explain product reviews?,You can read customer reviews on the product page to learn about other buyers' experiences.
+intent_047,Product Information,How can I get help with product reviews?,You can read customer reviews on the product page to learn about other buyers' experiences.
+intent_047,Product Information,I need assistance with product reviews.,You can read customer reviews on the product page to learn about other buyers' experiences.
+intent_047,Product Information,I have a question about product reviews.,You can read customer reviews on the product page to learn about other buyers' experiences.
+intent_047,Product Information,I'm looking for help with product reviews.,You can read customer reviews on the product page to learn about other buyers' experiences.
+intent_047,Product Information,Please guide me regarding product reviews.,You can read customer reviews on the product page to learn about other buyers' experiences.
+intent_047,Product Information,What should I do about product reviews?,You can read customer reviews on the product page to learn about other buyers' experiences.
+intent_048,Product Information,What should I do about product care instructions?,Check the product description or included documentation for care and maintenance instructions.
+intent_048,Product Information,I'm looking for help with product care instructions.,Check the product description or included documentation for care and maintenance instructions.
+intent_048,Product Information,Could you help me with product care instructions?,Check the product description or included documentation for care and maintenance instructions.
+intent_048,Product Information,I have a question about product care instructions.,Check the product description or included documentation for care and maintenance instructions.
+intent_048,Product Information,Please guide me regarding product care instructions.,Check the product description or included documentation for care and maintenance instructions.
+intent_048,Product Information,Can you explain product care instructions?,Check the product description or included documentation for care and maintenance instructions.
+intent_048,Product Information,How can I get help with product care instructions?,Check the product description or included documentation for care and maintenance instructions.
+intent_048,Product Information,Could you provide more details about product care instructions?,Check the product description or included documentation for care and maintenance instructions.
+intent_049,Product Information,Could you provide more details about product recommendations?,"You can compare product features, specifications and customer reviews to find an option that suits your needs."
+intent_049,Product Information,What should I do about product recommendations?,"You can compare product features, specifications and customer reviews to find an option that suits your needs."
+intent_049,Product Information,How can I get help with product recommendations?,"You can compare product features, specifications and customer reviews to find an option that suits your needs."
+intent_049,Product Information,I need assistance with product recommendations.,"You can compare product features, specifications and customer reviews to find an option that suits your needs."
+intent_049,Product Information,Please guide me regarding product recommendations.,"You can compare product features, specifications and customer reviews to find an option that suits your needs."
+intent_049,Product Information,Where can I find information about product recommendations?,"You can compare product features, specifications and customer reviews to find an option that suits your needs."
+intent_049,Product Information,I have a question about product recommendations.,"You can compare product features, specifications and customer reviews to find an option that suits your needs."
+intent_049,Product Information,Could you help me with product recommendations?,"You can compare product features, specifications and customer reviews to find an option that suits your needs."
+intent_050,Complaints,Where can I find information about poor customer service?,We are sorry to hear about your experience. Please share the details of your issue with customer support so it can be reviewed.
+intent_050,Complaints,Could you help me with poor customer service?,We are sorry to hear about your experience. Please share the details of your issue with customer support so it can be reviewed.
+intent_050,Complaints,What should I do about poor customer service?,We are sorry to hear about your experience. Please share the details of your issue with customer support so it can be reviewed.
+intent_050,Complaints,Can you explain poor customer service?,We are sorry to hear about your experience. Please share the details of your issue with customer support so it can be reviewed.
+intent_050,Complaints,Could you provide more details about poor customer service?,We are sorry to hear about your experience. Please share the details of your issue with customer support so it can be reviewed.
+intent_050,Complaints,Please guide me regarding poor customer service.,We are sorry to hear about your experience. Please share the details of your issue with customer support so it can be reviewed.
+intent_050,Complaints,I need assistance with poor customer service.,We are sorry to hear about your experience. Please share the details of your issue with customer support so it can be reviewed.
+intent_050,Complaints,I have a question about poor customer service.,We are sorry to hear about your experience. Please share the details of your issue with customer support so it can be reviewed.
+intent_051,Complaints,How can I get help with a rude delivery experience?,We apologise for the unpleasant experience. Please provide the order details and describe what happened so the complaint can be reviewed.
+intent_051,Complaints,Could you provide more details about a rude delivery experience?,We apologise for the unpleasant experience. Please provide the order details and describe what happened so the complaint can be reviewed.
+intent_051,Complaints,Please guide me regarding a rude delivery experience.,We apologise for the unpleasant experience. Please provide the order details and describe what happened so the complaint can be reviewed.
+intent_051,Complaints,Can you explain a rude delivery experience?,We apologise for the unpleasant experience. Please provide the order details and describe what happened so the complaint can be reviewed.
+intent_051,Complaints,I need assistance with a rude delivery experience.,We apologise for the unpleasant experience. Please provide the order details and describe what happened so the complaint can be reviewed.
+intent_051,Complaints,I have a question about a rude delivery experience.,We apologise for the unpleasant experience. Please provide the order details and describe what happened so the complaint can be reviewed.
+intent_051,Complaints,What should I do about a rude delivery experience?,We apologise for the unpleasant experience. Please provide the order details and describe what happened so the complaint can be reviewed.
+intent_051,Complaints,I'm looking for help with a rude delivery experience.,We apologise for the unpleasant experience. Please provide the order details and describe what happened so the complaint can be reviewed.
+intent_052,Complaints,How can I get help with a repeated delivery delay?,We understand that repeated delays are frustrating. Please share your order details so customer support can investigate.
+intent_052,Complaints,Where can I find information about a repeated delivery delay?,We understand that repeated delays are frustrating. Please share your order details so customer support can investigate.
+intent_052,Complaints,Could you provide more details about a repeated delivery delay?,We understand that repeated delays are frustrating. Please share your order details so customer support can investigate.
+intent_052,Complaints,Could you help me with a repeated delivery delay?,We understand that repeated delays are frustrating. Please share your order details so customer support can investigate.
+intent_052,Complaints,Can you explain a repeated delivery delay?,We understand that repeated delays are frustrating. Please share your order details so customer support can investigate.
+intent_052,Complaints,What should I do about a repeated delivery delay?,We understand that repeated delays are frustrating. Please share your order details so customer support can investigate.
+intent_052,Complaints,Please guide me regarding a repeated delivery delay.,We understand that repeated delays are frustrating. Please share your order details so customer support can investigate.
+intent_052,Complaints,I have a question about a repeated delivery delay.,We understand that repeated delays are frustrating. Please share your order details so customer support can investigate.
+intent_053,Complaints,Please guide me regarding an unresolved complaint.,Please provide your previous complaint reference so customer support can review the matter.
+intent_053,Complaints,Where can I find information about an unresolved complaint?,Please provide your previous complaint reference so customer support can review the matter.
+intent_053,Complaints,What should I do about an unresolved complaint?,Please provide your previous complaint reference so customer support can review the matter.
+intent_053,Complaints,I have a question about an unresolved complaint.,Please provide your previous complaint reference so customer support can review the matter.
+intent_053,Complaints,Could you help me with an unresolved complaint?,Please provide your previous complaint reference so customer support can review the matter.
+intent_053,Complaints,Could you provide more details about an unresolved complaint?,Please provide your previous complaint reference so customer support can review the matter.
+intent_053,Complaints,I need assistance with an unresolved complaint.,Please provide your previous complaint reference so customer support can review the matter.
+intent_053,Complaints,How can I get help with an unresolved complaint?,Please provide your previous complaint reference so customer support can review the matter.
+intent_054,Complaints,Can you explain incorrect product information?,Thank you for reporting this. Please share the product name and the information you believe is incorrect.
+intent_054,Complaints,How can I get help with incorrect product information?,Thank you for reporting this. Please share the product name and the information you believe is incorrect.
+intent_054,Complaints,I need assistance with incorrect product information.,Thank you for reporting this. Please share the product name and the information you believe is incorrect.
+intent_054,Complaints,I have a question about incorrect product information.,Thank you for reporting this. Please share the product name and the information you believe is incorrect.
+intent_054,Complaints,Where can I find information about incorrect product information?,Thank you for reporting this. Please share the product name and the information you believe is incorrect.
+intent_054,Complaints,Could you help me with incorrect product information?,Thank you for reporting this. Please share the product name and the information you believe is incorrect.
+intent_054,Complaints,What should I do about incorrect product information?,Thank you for reporting this. Please share the product name and the information you believe is incorrect.
+intent_054,Complaints,I'm looking for help with incorrect product information.,Thank you for reporting this. Please share the product name and the information you believe is incorrect.
+intent_055,Complaints,I have a question about a missing item complaint.,We are sorry about the missing item. Please share your order details so the issue can be investigated.
+intent_055,Complaints,I'm looking for help with a missing item complaint.,We are sorry about the missing item. Please share your order details so the issue can be investigated.
+intent_055,Complaints,Can you explain a missing item complaint?,We are sorry about the missing item. Please share your order details so the issue can be investigated.
+intent_055,Complaints,Please guide me regarding a missing item complaint.,We are sorry about the missing item. Please share your order details so the issue can be investigated.
+intent_055,Complaints,I need assistance with a missing item complaint.,We are sorry about the missing item. Please share your order details so the issue can be investigated.
+intent_055,Complaints,Could you provide more details about a missing item complaint?,We are sorry about the missing item. Please share your order details so the issue can be investigated.
+intent_055,Complaints,How can I get help with a missing item complaint?,We are sorry about the missing item. Please share your order details so the issue can be investigated.
+intent_055,Complaints,What should I do about a missing item complaint?,We are sorry about the missing item. Please share your order details so the issue can be investigated.
+intent_056,Complaints,I need assistance with a billing complaint.,Please provide the order number and transaction details so customer support can review the billing issue.
+intent_056,Complaints,What should I do about a billing complaint?,Please provide the order number and transaction details so customer support can review the billing issue.
+intent_056,Complaints,Could you help me with a billing complaint?,Please provide the order number and transaction details so customer support can review the billing issue.
+intent_056,Complaints,Can you explain a billing complaint?,Please provide the order number and transaction details so customer support can review the billing issue.
+intent_056,Complaints,I'm looking for help with a billing complaint.,Please provide the order number and transaction details so customer support can review the billing issue.
+intent_056,Complaints,Where can I find information about a billing complaint?,Please provide the order number and transaction details so customer support can review the billing issue.
+intent_056,Complaints,Please guide me regarding a billing complaint.,Please provide the order number and transaction details so customer support can review the billing issue.
+intent_056,Complaints,I have a question about a billing complaint.,Please provide the order number and transaction details so customer support can review the billing issue.
+intent_057,Complaints,I need assistance with a damaged product complaint.,We are sorry the product arrived damaged. Please share photographs and your order details for review.
+intent_057,Complaints,I have a question about a damaged product complaint.,We are sorry the product arrived damaged. Please share photographs and your order details for review.
+intent_057,Complaints,What should I do about a damaged product complaint?,We are sorry the product arrived damaged. Please share photographs and your order details for review.
+intent_057,Complaints,Where can I find information about a damaged product complaint?,We are sorry the product arrived damaged. Please share photographs and your order details for review.
+intent_057,Complaints,How can I get help with a damaged product complaint?,We are sorry the product arrived damaged. Please share photographs and your order details for review.
+intent_057,Complaints,I'm looking for help with a damaged product complaint.,We are sorry the product arrived damaged. Please share photographs and your order details for review.
+intent_057,Complaints,Could you help me with a damaged product complaint?,We are sorry the product arrived damaged. Please share photographs and your order details for review.
+intent_057,Complaints,Could you provide more details about a damaged product complaint?,We are sorry the product arrived damaged. Please share photographs and your order details for review.
+intent_058,Complaints,Could you provide more details about feedback about the service?,Thank you for your feedback. We appreciate you taking the time to share your experience.
+intent_058,Complaints,I have a question about feedback about the service.,Thank you for your feedback. We appreciate you taking the time to share your experience.
+intent_058,Complaints,What should I do about feedback about the service?,Thank you for your feedback. We appreciate you taking the time to share your experience.
+intent_058,Complaints,Can you explain feedback about the service?,Thank you for your feedback. We appreciate you taking the time to share your experience.
+intent_058,Complaints,Could you help me with feedback about the service?,Thank you for your feedback. We appreciate you taking the time to share your experience.
+intent_058,Complaints,Where can I find information about feedback about the service?,Thank you for your feedback. We appreciate you taking the time to share your experience.
+intent_058,Complaints,How can I get help with feedback about the service?,Thank you for your feedback. We appreciate you taking the time to share your experience.
+intent_058,Complaints,Please guide me regarding feedback about the service.,Thank you for your feedback. We appreciate you taking the time to share your experience.
+intent_059,Complaints,How can I get help with escalating an issue?,Please share your previous complaint reference and a brief description of the unresolved issue so it can be reviewed for escalation.
+intent_059,Complaints,Could you help me with escalating an issue?,Please share your previous complaint reference and a brief description of the unresolved issue so it can be reviewed for escalation.
+intent_059,Complaints,I need assistance with escalating an issue.,Please share your previous complaint reference and a brief description of the unresolved issue so it can be reviewed for escalation.
+intent_059,Complaints,Could you provide more details about escalating an issue?,Please share your previous complaint reference and a brief description of the unresolved issue so it can be reviewed for escalation.
+intent_059,Complaints,Where can I find information about escalating an issue?,Please share your previous complaint reference and a brief description of the unresolved issue so it can be reviewed for escalation.
+intent_059,Complaints,I have a question about escalating an issue.,Please share your previous complaint reference and a brief description of the unresolved issue so it can be reviewed for escalation.
+intent_059,Complaints,Can you explain escalating an issue?,Please share your previous complaint reference and a brief description of the unresolved issue so it can be reviewed for escalation.
+intent_059,Complaints,What should I do about escalating an issue?,Please share your previous complaint reference and a brief description of the unresolved issue so it can be reviewed for escalation.
+intent_060,Technical Support,What should I do about a website loading problem?,Try refreshing the page and checking your internet connection. You can also try another browser.
+intent_060,Technical Support,How can I get help with a website loading problem?,Try refreshing the page and checking your internet connection. You can also try another browser.
+intent_060,Technical Support,Where can I find information about a website loading problem?,Try refreshing the page and checking your internet connection. You can also try another browser.
+intent_060,Technical Support,I have a question about a website loading problem.,Try refreshing the page and checking your internet connection. You can also try another browser.
+intent_060,Technical Support,Can you explain a website loading problem?,Try refreshing the page and checking your internet connection. You can also try another browser.
+intent_060,Technical Support,Could you help me with a website loading problem?,Try refreshing the page and checking your internet connection. You can also try another browser.
+intent_060,Technical Support,Could you provide more details about a website loading problem?,Try refreshing the page and checking your internet connection. You can also try another browser.
+intent_060,Technical Support,I'm looking for help with a website loading problem.,Try refreshing the page and checking your internet connection. You can also try another browser.
+intent_061,Technical Support,How can I get help with a checkout error?,"Refresh the page, check your connection and try again. If the problem continues, contact customer support with the error message."
+intent_061,Technical Support,I have a question about a checkout error.,"Refresh the page, check your connection and try again. If the problem continues, contact customer support with the error message."
+intent_061,Technical Support,Could you provide more details about a checkout error?,"Refresh the page, check your connection and try again. If the problem continues, contact customer support with the error message."
+intent_061,Technical Support,Can you explain a checkout error?,"Refresh the page, check your connection and try again. If the problem continues, contact customer support with the error message."
+intent_061,Technical Support,I'm looking for help with a checkout error.,"Refresh the page, check your connection and try again. If the problem continues, contact customer support with the error message."
+intent_061,Technical Support,I need assistance with a checkout error.,"Refresh the page, check your connection and try again. If the problem continues, contact customer support with the error message."
+intent_061,Technical Support,What should I do about a checkout error?,"Refresh the page, check your connection and try again. If the problem continues, contact customer support with the error message."
+intent_061,Technical Support,Could you help me with a checkout error?,"Refresh the page, check your connection and try again. If the problem continues, contact customer support with the error message."
+intent_062,Technical Support,Where can I find information about an app crashing?,"Try restarting the app and checking for updates. If the issue continues, contact customer support with your device details."
+intent_062,Technical Support,How can I get help with an app crashing?,"Try restarting the app and checking for updates. If the issue continues, contact customer support with your device details."
+intent_062,Technical Support,Please guide me regarding an app crashing.,"Try restarting the app and checking for updates. If the issue continues, contact customer support with your device details."
+intent_062,Technical Support,What should I do about an app crashing?,"Try restarting the app and checking for updates. If the issue continues, contact customer support with your device details."
+intent_062,Technical Support,I have a question about an app crashing.,"Try restarting the app and checking for updates. If the issue continues, contact customer support with your device details."
+intent_062,Technical Support,Can you explain an app crashing?,"Try restarting the app and checking for updates. If the issue continues, contact customer support with your device details."
+intent_062,Technical Support,Could you provide more details about an app crashing?,"Try restarting the app and checking for updates. If the issue continues, contact customer support with your device details."
+intent_062,Technical Support,I need assistance with an app crashing.,"Try restarting the app and checking for updates. If the issue continues, contact customer support with your device details."
+intent_063,Technical Support,Could you provide more details about a search problem?,Check your spelling and try a simpler search term. You can also refresh the page.
+intent_063,Technical Support,Please guide me regarding a search problem.,Check your spelling and try a simpler search term. You can also refresh the page.
+intent_063,Technical Support,How can I get help with a search problem?,Check your spelling and try a simpler search term. You can also refresh the page.
+intent_063,Technical Support,What should I do about a search problem?,Check your spelling and try a simpler search term. You can also refresh the page.
+intent_063,Technical Support,I have a question about a search problem.,Check your spelling and try a simpler search term. You can also refresh the page.
+intent_063,Technical Support,Where can I find information about a search problem?,Check your spelling and try a simpler search term. You can also refresh the page.
+intent_063,Technical Support,I need assistance with a search problem.,Check your spelling and try a simpler search term. You can also refresh the page.
+intent_063,Technical Support,I'm looking for help with a search problem.,Check your spelling and try a simpler search term. You can also refresh the page.
+intent_064,Technical Support,I need assistance with a product page error.,"Refresh the page and try opening it again. If the error continues, contact customer support."
+intent_064,Technical Support,Could you help me with a product page error?,"Refresh the page and try opening it again. If the error continues, contact customer support."
+intent_064,Technical Support,Please guide me regarding a product page error.,"Refresh the page and try opening it again. If the error continues, contact customer support."
+intent_064,Technical Support,What should I do about a product page error?,"Refresh the page and try opening it again. If the error continues, contact customer support."
+intent_064,Technical Support,I have a question about a product page error.,"Refresh the page and try opening it again. If the error continues, contact customer support."
+intent_064,Technical Support,Where can I find information about a product page error?,"Refresh the page and try opening it again. If the error continues, contact customer support."
+intent_064,Technical Support,I'm looking for help with a product page error.,"Refresh the page and try opening it again. If the error continues, contact customer support."
+intent_064,Technical Support,How can I get help with a product page error?,"Refresh the page and try opening it again. If the error continues, contact customer support."
+intent_065,Technical Support,I need assistance with a cart not updating.,Refresh your cart and check whether the item is still available. Try adding the item again if necessary.
+intent_065,Technical Support,How can I get help with a cart not updating?,Refresh your cart and check whether the item is still available. Try adding the item again if necessary.
+intent_065,Technical Support,I have a question about a cart not updating.,Refresh your cart and check whether the item is still available. Try adding the item again if necessary.
+intent_065,Technical Support,Could you help me with a cart not updating?,Refresh your cart and check whether the item is still available. Try adding the item again if necessary.
+intent_065,Technical Support,Please guide me regarding a cart not updating.,Refresh your cart and check whether the item is still available. Try adding the item again if necessary.
+intent_065,Technical Support,What should I do about a cart not updating?,Refresh your cart and check whether the item is still available. Try adding the item again if necessary.
+intent_065,Technical Support,Could you provide more details about a cart not updating?,Refresh your cart and check whether the item is still available. Try adding the item again if necessary.
+intent_065,Technical Support,I'm looking for help with a cart not updating.,Refresh your cart and check whether the item is still available. Try adding the item again if necessary.
+intent_066,Technical Support,Could you help me with a website error message?,"Note the error message, refresh the page and try again. Contact customer support if the problem persists."
+intent_066,Technical Support,I'm looking for help with a website error message.,"Note the error message, refresh the page and try again. Contact customer support if the problem persists."
+intent_066,Technical Support,Could you provide more details about a website error message?,"Note the error message, refresh the page and try again. Contact customer support if the problem persists."
+intent_066,Technical Support,What should I do about a website error message?,"Note the error message, refresh the page and try again. Contact customer support if the problem persists."
+intent_066,Technical Support,I need assistance with a website error message.,"Note the error message, refresh the page and try again. Contact customer support if the problem persists."
+intent_066,Technical Support,I have a question about a website error message.,"Note the error message, refresh the page and try again. Contact customer support if the problem persists."
+intent_066,Technical Support,How can I get help with a website error message?,"Note the error message, refresh the page and try again. Contact customer support if the problem persists."
+intent_066,Technical Support,Please guide me regarding a website error message.,"Note the error message, refresh the page and try again. Contact customer support if the problem persists."
+intent_067,Technical Support,I'm looking for help with an app update problem.,"Check your internet connection and available device storage, then try updating the app again."
+intent_067,Technical Support,Could you help me with an app update problem?,"Check your internet connection and available device storage, then try updating the app again."
+intent_067,Technical Support,Can you explain an app update problem?,"Check your internet connection and available device storage, then try updating the app again."
+intent_067,Technical Support,Could you provide more details about an app update problem?,"Check your internet connection and available device storage, then try updating the app again."
+intent_067,Technical Support,What should I do about an app update problem?,"Check your internet connection and available device storage, then try updating the app again."
+intent_067,Technical Support,Where can I find information about an app update problem?,"Check your internet connection and available device storage, then try updating the app again."
+intent_067,Technical Support,I have a question about an app update problem.,"Check your internet connection and available device storage, then try updating the app again."
+intent_067,Technical Support,How can I get help with an app update problem?,"Check your internet connection and available device storage, then try updating the app again."
+intent_068,Technical Support,Where can I find information about a notification problem?,Check your device notification settings and the notification permissions for the app.
+intent_068,Technical Support,Could you help me with a notification problem?,Check your device notification settings and the notification permissions for the app.
+intent_068,Technical Support,Can you explain a notification problem?,Check your device notification settings and the notification permissions for the app.
+intent_068,Technical Support,What should I do about a notification problem?,Check your device notification settings and the notification permissions for the app.
+intent_068,Technical Support,I have a question about a notification problem.,Check your device notification settings and the notification permissions for the app.
+intent_068,Technical Support,I'm looking for help with a notification problem.,Check your device notification settings and the notification permissions for the app.
+intent_068,Technical Support,How can I get help with a notification problem?,Check your device notification settings and the notification permissions for the app.
+intent_068,Technical Support,Could you provide more details about a notification problem?,Check your device notification settings and the notification permissions for the app.
+intent_069,Technical Support,Where can I find information about a slow website?,"Check your internet connection, close unnecessary browser tabs and refresh the website."
+intent_069,Technical Support,I'm looking for help with a slow website.,"Check your internet connection, close unnecessary browser tabs and refresh the website."
+intent_069,Technical Support,Could you help me with a slow website?,"Check your internet connection, close unnecessary browser tabs and refresh the website."
+intent_069,Technical Support,How can I get help with a slow website?,"Check your internet connection, close unnecessary browser tabs and refresh the website."
+intent_069,Technical Support,Please guide me regarding a slow website.,"Check your internet connection, close unnecessary browser tabs and refresh the website."
+intent_069,Technical Support,I have a question about a slow website.,"Check your internet connection, close unnecessary browser tabs and refresh the website."
+intent_069,Technical Support,I need assistance with a slow website.,"Check your internet connection, close unnecessary browser tabs and refresh the website."
+intent_069,Technical Support,Can you explain a slow website?,"Check your internet connection, close unnecessary browser tabs and refresh the website."
+intent_070,General Support,Can you explain contacting customer support?,Please use the customer support contact option available on the website or app for assistance.
+intent_070,General Support,I need assistance with contacting customer support.,Please use the customer support contact option available on the website or app for assistance.
+intent_070,General Support,I have a question about contacting customer support.,Please use the customer support contact option available on the website or app for assistance.
+intent_070,General Support,Where can I find information about contacting customer support?,Please use the customer support contact option available on the website or app for assistance.
+intent_070,General Support,Could you provide more details about contacting customer support?,Please use the customer support contact option available on the website or app for assistance.
+intent_070,General Support,Please guide me regarding contacting customer support.,Please use the customer support contact option available on the website or app for assistance.
+intent_070,General Support,Could you help me with contacting customer support?,Please use the customer support contact option available on the website or app for assistance.
+intent_070,General Support,What should I do about contacting customer support?,Please use the customer support contact option available on the website or app for assistance.
+intent_071,General Support,What should I do about getting help with a purchase?,Please share your order details and describe the issue so customer support can assist you.
+intent_071,General Support,Where can I find information about getting help with a purchase?,Please share your order details and describe the issue so customer support can assist you.
+intent_071,General Support,Please guide me regarding getting help with a purchase.,Please share your order details and describe the issue so customer support can assist you.
+intent_071,General Support,I'm looking for help with getting help with a purchase.,Please share your order details and describe the issue so customer support can assist you.
+intent_071,General Support,Could you provide more details about getting help with a purchase?,Please share your order details and describe the issue so customer support can assist you.
+intent_071,General Support,Can you explain getting help with a purchase?,Please share your order details and describe the issue so customer support can assist you.
+intent_071,General Support,Could you help me with getting help with a purchase?,Please share your order details and describe the issue so customer support can assist you.
+intent_071,General Support,I need assistance with getting help with a purchase.,Please share your order details and describe the issue so customer support can assist you.
+intent_072,General Support,I need assistance with finding information about an order.,You can find order information in the Orders section of your account.
+intent_072,General Support,Can you explain finding information about an order?,You can find order information in the Orders section of your account.
+intent_072,General Support,I have a question about finding information about an order.,You can find order information in the Orders section of your account.
+intent_072,General Support,How can I get help with finding information about an order?,You can find order information in the Orders section of your account.
+intent_072,General Support,Could you provide more details about finding information about an order?,You can find order information in the Orders section of your account.
+intent_072,General Support,I'm looking for help with finding information about an order.,You can find order information in the Orders section of your account.
+intent_072,General Support,Could you help me with finding information about an order?,You can find order information in the Orders section of your account.
+intent_072,General Support,What should I do about finding information about an order?,You can find order information in the Orders section of your account.
+intent_073,General Support,Could you provide more details about understanding the shopping process?,"Choose a product, add it to your cart, provide your delivery details and complete checkout using an available payment method."
+intent_073,General Support,I'm looking for help with understanding the shopping process.,"Choose a product, add it to your cart, provide your delivery details and complete checkout using an available payment method."
+intent_073,General Support,I need assistance with understanding the shopping process.,"Choose a product, add it to your cart, provide your delivery details and complete checkout using an available payment method."
+intent_073,General Support,Can you explain understanding the shopping process?,"Choose a product, add it to your cart, provide your delivery details and complete checkout using an available payment method."
+intent_073,General Support,I have a question about understanding the shopping process.,"Choose a product, add it to your cart, provide your delivery details and complete checkout using an available payment method."
+intent_073,General Support,What should I do about understanding the shopping process?,"Choose a product, add it to your cart, provide your delivery details and complete checkout using an available payment method."
+intent_073,General Support,Please guide me regarding understanding the shopping process.,"Choose a product, add it to your cart, provide your delivery details and complete checkout using an available payment method."
+intent_073,General Support,Where can I find information about understanding the shopping process?,"Choose a product, add it to your cart, provide your delivery details and complete checkout using an available payment method."
+intent_074,General Support,Please guide me regarding whether my request was received.,Check your registered email or account notifications for an acknowledgement of your request.
+intent_074,General Support,I'm looking for help with whether my request was received.,Check your registered email or account notifications for an acknowledgement of your request.
+intent_074,General Support,Can you explain whether my request was received?,Check your registered email or account notifications for an acknowledgement of your request.
+intent_074,General Support,How can I get help with whether my request was received?,Check your registered email or account notifications for an acknowledgement of your request.
+intent_074,General Support,Where can I find information about whether my request was received?,Check your registered email or account notifications for an acknowledgement of your request.
+intent_074,General Support,I need assistance with whether my request was received.,Check your registered email or account notifications for an acknowledgement of your request.
+intent_074,General Support,What should I do about whether my request was received?,Check your registered email or account notifications for an acknowledgement of your request.
+intent_074,General Support,Could you provide more details about whether my request was received?,Check your registered email or account notifications for an acknowledgement of your request.
+intent_075,General Support,I have a question about giving feedback.,You can share your feedback through the customer support section of the website or app.
+intent_075,General Support,Could you help me with giving feedback?,You can share your feedback through the customer support section of the website or app.
+intent_075,General Support,Where can I find information about giving feedback?,You can share your feedback through the customer support section of the website or app.
+intent_075,General Support,Please guide me regarding giving feedback.,You can share your feedback through the customer support section of the website or app.
+intent_075,General Support,How can I get help with giving feedback?,You can share your feedback through the customer support section of the website or app.
+intent_075,General Support,I need assistance with giving feedback.,You can share your feedback through the customer support section of the website or app.
+intent_075,General Support,Could you provide more details about giving feedback?,You can share your feedback through the customer support section of the website or app.
+intent_075,General Support,Can you explain giving feedback?,You can share your feedback through the customer support section of the website or app.
+intent_076,General Support,Could you provide more details about finding help on the website?,Look for the Help or Customer Support section on the website for assistance.
+intent_076,General Support,How can I get help with finding help on the website?,Look for the Help or Customer Support section on the website for assistance.
+intent_076,General Support,Where can I find information about finding help on the website?,Look for the Help or Customer Support section on the website for assistance.
+intent_076,General Support,I'm looking for help with finding help on the website.,Look for the Help or Customer Support section on the website for assistance.
+intent_076,General Support,I have a question about finding help on the website.,Look for the Help or Customer Support section on the website for assistance.
+intent_076,General Support,What should I do about finding help on the website?,Look for the Help or Customer Support section on the website for assistance.
+intent_076,General Support,I need assistance with finding help on the website.,Look for the Help or Customer Support section on the website for assistance.
+intent_076,General Support,Can you explain finding help on the website?,Look for the Help or Customer Support section on the website for assistance.
+intent_077,General Support,What should I do about getting assistance with an order issue?,Please provide your order details and explain the issue so customer support can investigate.
+intent_077,General Support,How can I get help with getting assistance with an order issue?,Please provide your order details and explain the issue so customer support can investigate.
+intent_077,General Support,Could you help me with getting assistance with an order issue?,Please provide your order details and explain the issue so customer support can investigate.
+intent_077,General Support,I need assistance with getting assistance with an order issue.,Please provide your order details and explain the issue so customer support can investigate.
+intent_077,General Support,Could you provide more details about getting assistance with an order issue?,Please provide your order details and explain the issue so customer support can investigate.
+intent_077,General Support,Can you explain getting assistance with an order issue?,Please provide your order details and explain the issue so customer support can investigate.
+intent_077,General Support,I have a question about getting assistance with an order issue.,Please provide your order details and explain the issue so customer support can investigate.
+intent_077,General Support,Please guide me regarding getting assistance with an order issue.,Please provide your order details and explain the issue so customer support can investigate.
+intent_078,General Support,I need assistance with understand the return policy.,Return conditions depend on the product category and applicable policy. Check the return information on the product page.
+intent_078,General Support,How can I get help with understand the return policy?,Return conditions depend on the product category and applicable policy. Check the return information on the product page.
+intent_078,General Support,Can you explain understand the return policy?,Return conditions depend on the product category and applicable policy. Check the return information on the product page.
+intent_078,General Support,What should I do about understand the return policy?,Return conditions depend on the product category and applicable policy. Check the return information on the product page.
+intent_078,General Support,I'm looking for help with understand the return policy.,Return conditions depend on the product category and applicable policy. Check the return information on the product page.
+intent_078,General Support,I have a question about understand the return policy.,Return conditions depend on the product category and applicable policy. Check the return information on the product page.
+intent_078,General Support,Could you provide more details about understand the return policy?,Return conditions depend on the product category and applicable policy. Check the return information on the product page.
+intent_078,General Support,Please guide me regarding understand the return policy.,Return conditions depend on the product category and applicable policy. Check the return information on the product page.
+intent_079,General Support,How can I get help with customer support services?,"Customer support can help with orders, payments, returns, accounts, product information and technical issues."
+intent_079,General Support,Can you explain customer support services?,"Customer support can help with orders, payments, returns, accounts, product information and technical issues."
+intent_079,General Support,I'm looking for help with customer support services.,"Customer support can help with orders, payments, returns, accounts, product information and technical issues."
+intent_079,General Support,Where can I find information about customer support services?,"Customer support can help with orders, payments, returns, accounts, product information and technical issues."
+intent_079,General Support,Could you provide more details about customer support services?,"Customer support can help with orders, payments, returns, accounts, product information and technical issues."
+intent_079,General Support,Could you help me with customer support services?,"Customer support can help with orders, payments, returns, accounts, product information and technical issues."
+intent_079,General Support,I have a question about customer support services.,"Customer support can help with orders, payments, returns, accounts, product information and technical issues."
+intent_079,General Support,I need assistance with customer support services.,"Customer support can help with orders, payments, returns, accounts, product information and technical issues."
